@@ -1213,7 +1213,7 @@ function setMeta(title, desc){
   const m = document.querySelector('meta[name="description"]');
   if(m && desc) m.setAttribute("content", desc);
   const c = document.querySelector('link[rel="canonical"]');
-  if(c) c.setAttribute("href", "https://trasiego.net" + (location.pathname.replace(/\/+$/, "") || "/"));
+  if(c) c.setAttribute("href", "https://trasiego.net" + (location.pathname.replace(/\/+$/, "") + "/"));
 }
 
 function route(){
