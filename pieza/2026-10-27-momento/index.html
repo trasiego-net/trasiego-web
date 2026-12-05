@@ -11,18 +11,18 @@
 <link rel="canonical" href="https://trasiego.net/pieza/2026-10-27-momento/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=EB+Garamond:wght@600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#e8e9e2;
-    --paper-deep:#dee0d6;
-    --card:#f3f4ee;
-    --ink:#14171a;
-    --ink-mid:#4b4f4c;
-    --faded:#8b8f87;
-    --rule:#c6c8be;
-    --accent:#4b5d45;
-    --accent-bright:#6b8060;
+    --paper:#f5f4ee;
+    --paper-deep:#e8eff0;
+    --card:#faf8ef;
+    --ink:#292923;
+    --ink-mid:#48545a;
+    --faded:#52717b;
+    --rule:#c3d0d2;
+    --accent:#244650;
+    --accent-bright:#52717b;
     --maxw:760px;
     /* Escala tipográfica única: nunca por debajo de las fechas del Índice. */
     --t-meta:1rem;
@@ -33,7 +33,7 @@
     --t-destacado:clamp(2.1rem,5vw,2.3rem);
     --t-seccion:1.8rem;
     --t-titulo-secundario:1.5rem;
-    --t-marca:1.55rem;
+    --t-marca:2.375rem;
     --t-ornamento:11rem;
 
   }
@@ -57,7 +57,7 @@
   .shell{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
   /* Más anchura de lectura en escritorio; iPad y móvil conservan su maqueta. */
   @media (min-width:1100px){
-    :root{--maxw:1000px;}
+    :root{--maxw:1160px;}
     .shell{padding-left:24px;padding-right:24px;}
   }
 
@@ -101,7 +101,7 @@
     letter-spacing:.04em;
     text-transform:uppercase;
   }
-  nav.tabs a{white-space:nowrap;color:#6f746d;padding-bottom:4px;border-bottom:1px solid transparent;transition:color .15s, border-color .15s;}
+  nav.tabs a{white-space:nowrap;color:#52717b;padding-bottom:4px;border-bottom:1px solid transparent;transition:color .15s, border-color .15s;}
   nav.tabs a.compound-tab{display:inline-flex;align-items:baseline;gap:.34em;}
   nav.tabs a:hover{color:var(--ink);}
   nav.tabs a.active{color:var(--ink);border-color:var(--accent);}
@@ -220,7 +220,7 @@
     display:flex;gap:2px;font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);
   }
   .view-toggle button{
-    background:var(--card);border:1px solid var(--rule);color:#555b54;
+    background:var(--card);border:1px solid var(--rule);color:#48545a;
     padding:5px 12px;cursor:pointer;font-family:inherit;font-size:inherit;
     letter-spacing:.03em;transition:background .15s,color .15s;
   }
@@ -495,6 +495,20 @@
   .dos-bovedas-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:32px 0 0;align-items:stretch;}
   .dos-bovedas-photos img{display:block;width:100%;height:220px;object-fit:cover;border-radius:2px;}
   @media(max-width:600px){.dos-bovedas-photos{gap:8px}.dos-bovedas-photos img{height:150px}}
+
+  /* Identidad editorial azul petróleo y escala adaptable. */
+  .logo{font-family:'EB Garamond',Georgia,serif;font-weight:600;letter-spacing:1px;line-height:1;}
+  .logo a{display:flex;align-items:center;justify-content:center;width:230px;height:80px;background:var(--accent);color:#faf8ef;}
+  .logo .drip{display:none;}
+  .tagline{margin-top:12px;}
+  nav.tabs{flex-wrap:wrap;}
+  .idx-row .mid .teaser{font-size:1.3rem;line-height:1.5;}
+  .grid-card .gc-body{font-size:1.3rem;line-height:1.5;}
+  #view-essay,#view-other-article{text-align:left;}
+  #view-essay p,#view-other-article p{font-size:1.2rem;}
+  @media(min-width:681px) and (max-width:1099px){:root{--maxw:960px;}}
+  @media(min-width:651px) and (max-width:1399px) and (pointer:coarse){.idx-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  @media(max-width:560px){:root{--t-marca:2rem;}.logo a{width:195px;height:64px;}}
 </style>
 </head>
 <body>
