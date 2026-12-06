@@ -509,6 +509,11 @@
   @media(min-width:681px) and (max-width:1099px){:root{--maxw:960px;}}
   @media(min-width:651px) and (max-width:1399px) and (pointer:coarse){.idx-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
   @media(max-width:560px){:root{--t-marca:2rem;}.logo a{width:195px;height:64px;}}
+
+  /* Ajuste de lectura tras pruebas en iPad Pro. */
+  h1.piece-title{font-size:clamp(1.785rem,4.25vw,1.955rem);}
+  #view-essay,#view-other-article{max-width:620px;margin-inline:auto;}
+  .hero .excerpt,.idx-row .mid .teaser,.grid-card .gc-body{color:#45453f;}
 </style>
 </head>
 <body>
