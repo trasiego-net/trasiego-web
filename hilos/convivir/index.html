@@ -978,6 +978,12 @@ const maxWords = Math.max(...pieces.map(p=>p.words));
 // Para editar: cambiar name/desc, o añadir/quitar/reordenar slugs dentro de cada hilo.
 const hilos = [
   {
+    id: "ia",
+    name: "IA",
+    desc: "La inteligencia artificial y lo que su desarrollo nos obliga a reconsiderar sobre nosotros mismos.",
+    slugs: ["2026-10-27-momento", "adn", "captcha", "2026-11-02-sospecha", "cesion", "umbral", "2026-12-01-riemann", "filtro"]
+  },
+  {
     id: "mirar",
     name: "MIRAR",
     desc: "Entre lo que existe y lo que conseguimos ver.",
@@ -1012,12 +1018,6 @@ const hilos = [
     name: "ASOMBRO",
     desc: "Lo extraordinario que permanece escondido dentro de lo que damos por normal.",
     slugs: ["termodinamica","exaptacion","adn","huespedes","cifras","consciencia","2026-11-24-pendientes","sonemos","filtro","permanecer","amanece","2026-09-03-asombro","2026-10-20-lindes","2026-10-27-momento","gratis"]
-  },
-  {
-    id: "ia",
-    name: "IA",
-    desc: "La inteligencia artificial y lo que su desarrollo nos obliga a reconsiderar sobre nosotros mismos.",
-    slugs: ["2026-10-27-momento", "adn", "captcha", "2026-11-02-sospecha", "cesion", "umbral", "2026-12-01-riemann", "filtro"]
   }
 ];
 function piecesForHilo(hilo){
