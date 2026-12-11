@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta name="follow.it-verification-code" content="Vv2GUErzafms2tTD0rCD"/> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Precuela — TRASIEGO</title>
+<meta name="description" content="A principios del siglo XXI, los humanos crean la inteligencia artificial y celebran su éxito.">
+<meta property="og:title" content=" Precuela — TRASIEGO">
+<meta property="og:description" content="A principios del siglo XXI, los humanos crean la inteligencia artificial y celebran su éxito.">
+<link rel="canonical" href="https://trasiego.net/pieza/2026-12-11-precuela/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=EB+Garamond:wght@600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f5f4ee;
+    --paper-deep:#E6EFF2;
+    --card:#faf8ef;
+    --ink:#292923;
+    --ink-mid:#38535C;
+    --faded:#356B7B;
+    --rule:#BFD1D7;
+    --accent:#004B60;
+    --accent-bright:#356B7B;
+    --maxw:760px;
+    /* Escala tipográfica única: nunca por debajo de las fechas del Índice. */
+    --t-meta:1rem;
+    --t-subtitulo:1.2rem;
+    --t-nav:1.05rem;
+    --t-cuerpo:1.3rem;
+    --t-titulo:1.28rem;
+    --t-destacado:clamp(2.1rem,5vw,2.3rem);
+    --t-seccion:1.8rem;
+    --t-titulo-secundario:1.5rem;
+    --t-marca:2.375rem;
+    --t-ornamento:11rem;
+
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Newsreader',Georgia,serif;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
+  }
+
+  a{color:inherit;text-decoration:none;}
+  .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;}
+  .disp{font-family:'Space Grotesk',sans-serif;}
+
+  .shell{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+  /* Más anchura de lectura en escritorio; iPad y móvil conservan su maqueta. */
+  @media (min-width:1100px){
+    :root{--maxw:1160px;}
+    .shell{padding-left:24px;padding-right:24px;}
+  }
+
+  header.site{
+    border-bottom:1px solid var(--rule);
+    padding:34px 0 18px;
+  }
+  header.site .row{
+    display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;
+  }
+  .logo{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:var(--t-marca);
+    letter-spacing:0.02em;
+  }
+  .logo a{display:flex;align-items:baseline;gap:.5em;}
+  .logo .drip{
+    display:inline-block;width:7px;height:7px;border-radius:50%;
+    background:var(--accent);transform:translateY(-2px);
+  }
+  .tagline{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:var(--t-meta);
+    letter-spacing:.06em;
+    color:var(--faded);
+    text-transform:uppercase;
+  }
+  .progress{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:var(--t-meta);
+    color:var(--ink-mid);
+    white-space:nowrap;
+  }
+  .progress b{color:var(--accent);font-weight:500;}
+  nav.tabs{
+    margin-top:16px;
+    display:flex;gap:20px;align-items:center;flex-wrap:nowrap;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:var(--t-nav);
+    letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+  nav.tabs a{white-space:nowrap;color:#356B7B;padding-bottom:4px;border-bottom:1px solid transparent;transition:color .15s, border-color .15s;}
+  nav.tabs a.compound-tab{display:inline-flex;align-items:baseline;gap:.34em;}
+  nav.tabs a:hover{color:var(--ink);}
+  nav.tabs a.active{color:var(--ink);border-color:var(--accent);}
+  .search-wrap{margin-left:auto;position:relative;display:flex;align-items:center;gap:9px;}
+  .music-toggle{
+    border:0;background:transparent;color:var(--faded);padding:3px 2px;cursor:pointer;
+    font-family:'IBM Plex Mono',monospace;font-size:var(--t-nav);line-height:1;
+    transition:color .15s, opacity .15s;opacity:.72;
+  }
+  .music-toggle:hover,.music-toggle:focus{color:var(--ink);outline:none;opacity:1;}
+  .music-toggle.muted{opacity:.32;}
+  #search{
+    background:var(--card);border:1px solid var(--rule);border-radius:3px;
+    font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);color:var(--ink);
+    padding:8px 9px;width:120px;transition:width .2s, border-color .2s;
+  }
+  #search:focus{outline:none;border-color:var(--accent);width:140px;}
+  #search::placeholder{color:var(--faded);text-transform:none;letter-spacing:0;}
+
+
+  .search-results{display:none;}
+  .search-results.active{display:block;}
+  .search-results-head{
+    display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+    margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--rule);
+  }
+  .search-results-title{
+    font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);letter-spacing:.08em;
+    text-transform:uppercase;color:var(--faded);
+  }
+  .search-results-count{font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);color:var(--ink-mid);}
+  .search-result{
+    display:block;padding:18px 0;border-bottom:1px solid var(--rule);
+  }
+  .search-result:last-child{border-bottom:none;}
+  .search-result-type{
+    font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);letter-spacing:.06em;
+    text-transform:uppercase;color:var(--accent);margin-bottom:6px;
+  }
+  .search-result-title{
+    font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:var(--t-titulo);
+    line-height:1.25;color:var(--ink);
+  }
+  .search-result:hover .search-result-title{color:var(--accent);}
+  .search-result-snippet{margin-top:5px;font-size:var(--t-cuerpo);line-height:1.5;color:var(--ink-mid);font-style:normal;max-width:46ch;}
+
+  main{padding:38px 0 90px;}
+
+  .hero{
+    position:relative;
+    overflow:hidden;
+    background:var(--card);
+    border-left:3px solid var(--accent);
+    padding:24px 34px 22px 34px;
+    margin-top:0;
+  }
+  .hero::after{
+    content:'”';
+    position:absolute;
+    top:-0.32em;right:0.15em;
+    font-family:'Newsreader',serif;
+    font-size:var(--t-ornamento);
+    line-height:1;
+    color:var(--accent);
+    opacity:0.08;
+    pointer-events:none;
+  }
+  .hero .eyebrow{
+    display:inline-block;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:var(--t-meta);letter-spacing:.04em;text-transform:none;
+    color:#fff;background:var(--accent);
+    padding:4px 10px;border-radius:2px;
+    margin-bottom:18px;
+    position:relative;z-index:1;
+  }
+  .hero h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:600;
+    font-size:clamp(1.55rem,4vw,1.75rem);
+    letter-spacing:.005em;
+    line-height:0.98;
+    margin-bottom:14px;
+    position:relative;z-index:1;
+  }
+  .hero h2 a:hover{color:var(--accent);}
+  .hero .excerpt{
+    font-style:normal;
+    font-size:var(--t-cuerpo);line-height:1.65;color:var(--ink-mid);
+    max-width:780px;margin-bottom:16px;
+    position:relative;z-index:1;
+  }
+  .hero .hero-foot{
+    display:flex;align-items:center;gap:14px;
+    font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);
+    position:relative;z-index:1;
+  }
+  .hero .hero-foot a{
+    color:var(--ink);background:transparent;
+    border:1px solid var(--ink);
+    padding:9px 16px;
+    transition:background .15s, color .15s;
+  }
+  .hero .hero-foot a:hover{background:var(--ink);color:var(--paper);text-decoration:none;}
+  .hero .hero-foot a{color:var(--accent);font-weight:500;}
+  .hero .hero-foot a:hover{text-decoration:underline;}
+  .idx-heading{
+    font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);letter-spacing:.08em;
+    text-transform:uppercase;color:var(--faded);
+  }
+  .idx-heading-row{
+    display:flex;align-items:center;justify-content:space-between;
+    margin:34px 0 4px;
+  }
+  .view-toggle{
+    display:flex;gap:2px;font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);
+  }
+  .view-toggle button{
+    background:var(--card);border:1px solid var(--rule);color:#38535C;
+    padding:5px 12px;cursor:pointer;font-family:inherit;font-size:inherit;
+    letter-spacing:.03em;transition:background .15s,color .15s;
+  }
+  .view-toggle button.active{background:var(--accent);color:#fff;border-color:var(--accent);}
+  .view-toggle button:not(.active):hover{color:var(--ink);}
+  .idx-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap:1px;
+    background:var(--rule);
+    border:1px solid var(--rule);
+    margin-top:14px;
+  }
+  .grid-card{
+    background:var(--paper);
+    padding:22px 20px;
+    display:flex;flex-direction:column;min-width:0;overflow-wrap:break-word;
+  }
+  .grid-card .gc-title{
+    font-family:'IBM Plex Mono',monospace;
+    font-weight:600;font-size:var(--t-titulo);letter-spacing:.01em;
+    margin-bottom:10px;color:var(--ink);overflow-wrap:normal;word-break:normal;
+  }
+  .grid-card .gc-title .pipe{color:var(--accent);margin:0 .4em;}
+  .grid-card .gc-body{
+    font-size:var(--t-cuerpo);line-height:1.55;color:var(--ink-mid);
+    display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;
+    overflow:hidden;
+  }
+  @media (max-width:650px){
+    .idx-grid{grid-template-columns:minmax(0, 1fr);}
+  }
+  .idx-row{
+    display:grid;
+    grid-template-columns:34px 1fr auto;
+    gap:18px;
+    align-items:baseline;
+    padding:20px 0;
+    border-bottom:1px solid var(--rule);
+    cursor:pointer;
+    opacity:0;
+    transform:translateY(8px);
+    animation:rise .5s ease forwards;
+  }
+  @keyframes rise{to{opacity:1;transform:translateY(0);}}
+  .idx-row .n{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:var(--t-meta);
+    color:var(--ink-mid);
+    padding-top:0;
+  }
+  .idx-row .mid .title{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:600;
+    font-size:var(--t-titulo);
+    letter-spacing:.005em;
+    transition:color .15s;
+  }
+  .idx-row:hover .title{color:var(--accent);}
+  .idx-row .mid .teaser{
+    margin-top:5px;
+    font-style:normal;
+    color:var(--ink-mid);
+    font-size:var(--t-cuerpo);
+    line-height:1.5;
+    max-width:46ch;
+  }
+  .idx-row .meta{
+    text-align:right;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:var(--t-meta);
+    color:var(--faded);
+    display:flex;flex-direction:column;align-items:flex-end;gap:6px;
+    padding-top:0;
+    min-width:88px;
+  }
+  .gauge{
+    width:56px;height:4px;background:var(--paper-deep);border-radius:2px;overflow:hidden;
+  }
+  .gauge i{display:block;height:100%;background:var(--accent);border-radius:2px;}
+
+  .idx-row .arrow{display:inline-block;margin-left:2px;transition:transform .15s;}
+  .idx-row:hover .arrow{transform:translateX(3px);}
+
+  .no-results{
+    padding:40px 0;color:var(--faded);font-style:italic;font-size:var(--t-meta);text-align:center;
+  }
+
+  .essay-top{
+    display:flex;justify-content:space-between;align-items:center;
+    font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);color:var(--faded);
+    margin-bottom:30px;
+  }
+  .essay-top a.back:hover{color:var(--accent);}
+  #view-other-article .piece-meta{font-size:var(--t-subtitulo);color:var(--ink-mid);}
+  h1.piece-title{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:var(--t-destacado);
+  }
+  .piece-meta{
+    margin-top:14px;margin-bottom:38px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:var(--t-meta);color:var(--faded);
+    display:flex;gap:10px;align-items:center;
+  }
+  .piece-meta .dot{color:var(--rule);}
+  /* Anchura de lectura para los artículos abiertos. */
+  #view-essay, #view-other-article{max-width:700px;}
+  article.body p{
+    font-size:var(--t-cuerpo);
+    line-height:1.72;
+    color:var(--ink);
+    margin-bottom:1.25em;
+  }
+  article.body p:last-child{margin-bottom:0;}
+  .piece-figure{margin:34px 0 0;}
+  .piece-figure img{width:100%;max-width:420px;display:block;margin:0 auto;border-radius:2px;}
+
+  .prevnext{
+    margin-top:56px;padding-top:26px;border-top:1px solid var(--rule);
+    display:flex;justify-content:space-between;gap:20px;
+  }
+  .prevnext a{flex:1;font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);color:var(--faded);text-transform:uppercase;letter-spacing:.04em;}
+  .prevnext a .pn-title{
+    display:block;margin-top:6px;font-family:'Space Grotesk',sans-serif;
+    font-size:var(--t-titulo);color:var(--ink);text-transform:none;letter-spacing:0;font-weight:600;
+  }
+  .prevnext a:hover .pn-title{color:var(--accent);}
+  .prevnext .next{text-align:right;}
+
+  .about p{
+    font-size:var(--t-cuerpo);line-height:1.75;margin-bottom:1.2em;max-width:58ch;
+  }
+  .about .rules{
+    margin-top:36px;padding-top:26px;border-top:1px solid var(--rule);
+    display:grid;gap:18px;
+  }
+  .rule-item{display:grid;grid-template-columns:26px 1fr;gap:14px;}
+  .rule-item .rn{font-family:'IBM Plex Mono',monospace;color:var(--accent);font-size:var(--t-meta);padding-top:.2em;}
+  .rule-item p{font-size:var(--t-cuerpo);margin:0;max-width:56ch;color:var(--ink-mid);}
+  .biblio-list{
+    margin-top:30px;padding-top:26px;border-top:1px solid var(--rule);
+    columns:2;column-gap:42px;
+  }
+  .biblio-author{
+    display:inline-block;
+    width:100%;
+    vertical-align:top;
+    break-inside:avoid;
+    margin:0 0 24px;
+  }
+  @media(max-width:680px){
+    .biblio-list{columns:1;}
+  }
+  .biblio-author .an{
+    font-size:var(--t-titulo);font-weight:600;color:var(--ink);margin-bottom:6px;
+  }
+  .biblio-author ul{
+    list-style:none;margin:0;padding:0;
+  }
+  .biblio-author li{
+    font-size:var(--t-cuerpo);line-height:1.55;color:var(--ink-mid);font-style:italic;
+  }
+
+  .hilos-list{
+    margin-top:30px;padding-top:26px;border-top:1px solid var(--rule);
+    display:grid;gap:26px;
+  }
+  .hilo-item{
+    display:block;padding-bottom:22px;border-bottom:1px solid var(--rule);
+  }
+  .hilo-item:last-child{border-bottom:none;padding-bottom:0;}
+  .hilo-item .hn{
+    font-family:'Space Grotesk',sans-serif;font-weight:700;
+    font-size:var(--t-titulo-secundario);color:var(--ink);letter-spacing:.01em;
+  }
+  .hilo-item .hd{
+    font-style:italic;color:var(--ink-mid);font-size:var(--t-cuerpo);
+    margin-top:6px;max-width:56ch;line-height:1.5;
+  }
+  .hilo-item .hc{
+    font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);color:var(--accent);
+    margin-top:10px;display:inline-block;
+  }
+  .hilo-item:hover .hn{color:var(--accent);}
+
+  .author-block{
+    margin-top:40px;padding-top:32px;border-top:1px solid var(--rule);
+    display:flex;gap:24px;align-items:flex-start;
+  }
+  .author-photo{
+    flex:none;width:88px;height:88px;border-radius:50%;
+    background:var(--accent);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:var(--t-seccion);
+    overflow:hidden;
+    cursor:pointer;
+  }
+  .author-photo img{width:100%;height:100%;object-fit:cover;}
+  .lightbox{
+    position:fixed;inset:0;background:rgba(20,23,26,.88);
+    display:none;align-items:center;justify-content:center;
+    z-index:100;padding:24px;cursor:pointer;
+  }
+  .lightbox.active{display:flex;}
+  .lightbox img{max-width:min(420px,90vw);max-height:80vh;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.4);}
+  .author-name{
+    font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:var(--t-titulo);
+    margin-bottom:8px;
+  }
+  .author-text p{font-size:var(--t-cuerpo);line-height:1.75;color:var(--ink);max-width:58ch;margin:0;}
+  @media (max-width:560px){
+    .author-block{flex-direction:column;gap:16px;}
+  }
+
+  footer{
+    margin-top:70px;padding:26px 0 50px;border-top:1px solid var(--rule);
+    font-family:'IBM Plex Mono',monospace;font-size:var(--t-meta);color:var(--faded);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  }
+
+  .all-pieces-link{margin-top:0;padding:44px 0 44px;border-top:0;text-align:center;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:var(--t-meta);}
+  .all-pieces-link a{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:8px 14px;border-radius:0;font-weight:400;}
+  .all-pieces-link a:hover{background:var(--ink);color:#fff;text-decoration:none;}
+  /* La introducción de Otros textos sigue la misma composición que Acerca de. */
+  #view-otros .catalog-heading{margin:0 0 22px;}
+  #view-otros .otros-intro{font-family:inherit;font-size:var(--t-cuerpo);line-height:1.75;color:var(--ink);letter-spacing:normal;margin:0 0 1.2em;max-width:58ch;}
+  .other-entry{padding:24px 0;border-top:1px solid var(--rule);}
+  .other-entry h2{font-family:'Space Grotesk',sans-serif;font-size:var(--t-titulo);margin-bottom:8px;}
+  .other-entry p{color:var(--ink-mid);font-size:var(--t-subtitulo);line-height:1.55;margin-bottom:12px;}
+  .other-read{color:var(--accent);font-weight:600;font-size:var(--t-meta);}
+  .other-read:hover,.other-entry h2 a:hover{text-decoration:underline;}
+  .cuaderno-extra{margin-top:0;padding:28px 24px 24px;border-top:1px solid var(--rule);background:var(--card);font-family:'Space Grotesk',sans-serif;}
+  .cuaderno-extra-label{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:var(--t-meta);font-weight:400;color:var(--faded);letter-spacing:0;margin-bottom:16px;}
+  .cuaderno-extra-title{font-family:'Space Grotesk',sans-serif;font-size:var(--t-titulo-secundario);font-weight:600;margin:0 0 12px;}
+  .cuaderno-extra-meta{font-family:'Newsreader',Georgia,serif;font-size:var(--t-subtitulo);font-weight:400;letter-spacing:normal;line-height:1.55;color:var(--ink-mid);margin-bottom:16px;}
+  .cuaderno-extra-title a{font-family:inherit;font-size:inherit;color:inherit;font-weight:inherit;text-decoration:none;}
+  .cuaderno-extra-title a:hover{text-decoration:underline;}
+  body:has(#view-index.active) main{padding-bottom:24px;}
+  body:has(#view-index.active) footer{margin-top:28px;}
+  .catalog-heading{margin:28px 0 22px;}
+  .catalog-heading h1{font-family:'Space Grotesk',sans-serif;font-size:var(--t-seccion);margin:0 0 8px;}
+  .catalog-heading p{font-family:'IBM Plex Mono',monospace;color:var(--faded);font-size:var(--t-meta);margin:0;}
+  .view{display:none;}
+  .view.active{display:block;animation:fadeIn .35s ease;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+
+  @media (max-width:560px){
+    .shell{padding:0 18px;}
+    .idx-row{grid-template-columns:22px 1fr;}
+    .idx-row .meta{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;margin-top:8px;}
+    .gauge{width:40px;}
+    .prevnext{flex-direction:column;}
+    .prevnext .next{text-align:left;}
+    .search-wrap{margin-left:0;width:100%;}
+    #search{width:100%;}
+    #search:focus{width:100%;}
+    nav.tabs{flex-wrap:wrap;}
+  }
+
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+  /* En escritorio, tres columnas en el ancho de 1000 px; en iPad se mantienen dos. */
+  @media (min-width:1100px){
+    .idx-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .grid-card{padding:20px 14px;}
+    .grid-card .gc-body{font-size:1.17rem;line-height:1.55;}
+  }
+
+  /* Fotografías del artículo Dos bóvedas */
+  .dos-bovedas-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:32px 0 0;align-items:stretch;}
+  .dos-bovedas-photos img{display:block;width:100%;height:220px;object-fit:cover;border-radius:2px;}
+  @media(max-width:600px){.dos-bovedas-photos{gap:8px}.dos-bovedas-photos img{height:150px}}
+
+  /* Identidad editorial azul petróleo y escala adaptable. */
+  .logo{font-family:'EB Garamond',Georgia,serif;font-weight:600;letter-spacing:0.07em;line-height:1;}
+  .logo a{display:flex;align-items:center;justify-content:center;width:264px;height:80px;background:var(--accent);color:#faf8ef;}
+  .logo .drip{display:none;}
+  .tagline{margin-top:12px;}
+  nav.tabs{flex-wrap:wrap;}
+  .idx-row .mid .teaser{font-size:1.3rem;line-height:1.5;}
+  .grid-card .gc-body{font-size:1.3rem;line-height:1.5;}
+  #view-essay,#view-other-article{text-align:left;}
+  #view-essay p,#view-other-article p{font-size:1.2rem;}
+  @media(min-width:681px) and (max-width:1099px){:root{--maxw:960px;}}
+  @media(min-width:651px) and (max-width:1399px) and (pointer:coarse){.idx-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  @media(max-width:560px){:root{--t-marca:2rem;}.logo a{width:224px;height:64px;}}
+
+  /* Ajuste de lectura tras pruebas en iPad Pro. */
+  h1.piece-title{font-size:clamp(1.785rem,4.25vw,1.955rem);}
+  #view-essay,#view-other-article{max-width:620px;margin-inline:auto;}
+  .hero .excerpt,.idx-row .mid .teaser,.grid-card .gc-body{color:#45453f;}
+</style>
+<script type="application/ld+json" id="seo-data">{"@context": "https://schema.org", "@type": "Article", "headline": " Precuela", "description": "A principios del siglo XXI, los humanos crean la inteligencia artificial y celebran su éxito.", "datePublished": "2026-12-11", "author": {"@type": "Person", "@id": "https://trasiego.net/about/#autor", "name": "Florentino Alonso", "url": "https://trasiego.net/about/"}, "mainEntityOfPage": "https://trasiego.net/pieza/2026-12-11-precuela/", "isPartOf": {"@id": "https://trasiego.net/#website"}, "inLanguage": "es"}</script>
+</head>
+<body>
+
+<div class="shell">
+  <header class="site">
+    <div class="row">
+      <div class="logo"><a href="/" data-nav="index"><span class="drip"></span>TRASIEGO</a></div>
+
+    </div>
+    <div class="tagline">cuaderno · Florentino Alonso</div>
+    <nav class="tabs">
+      <a href="/" data-nav="index">Índice</a>
+      <a href="/hilos/" data-nav="hilos">Hilos</a>
+      <a href="/about/" data-nav="about" class="compound-tab"><span>Acerca</span><span>de</span></a>
+      <a href="/biblio/" data-nav="biblio">Biblioteca</a>
+      <a href="/otros-textos/" data-nav="otros" class="compound-tab"><span>Otros</span><span>textos</span></a>
+      <div class="search-wrap"><button id="music-toggle" class="music-toggle" type="button" aria-label="Reproducir música" title="Reproducir música">♫</button><input id="search" type="text" placeholder="buscar…"></div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="search-results" class="search-results"></section>
+
+    <section id="view-index" class="view">
+      <div id="hero" class="hero"></div>
+      <div class="idx-heading-row">
+        <div></div>
+        <div class="view-toggle" id="view-toggle">
+          <button type="button" data-view="list" class="active">Lista</button>
+          <button type="button" data-view="grid">Cuadrícula</button>
+        </div>
+      </div>
+      <div id="idx-list"></div>
+      <div id="idx-grid" class="idx-grid" style="display:none;"></div>
+      <div id="no-results" class="no-results" style="display:none;">Sin resultados.</div>
+      <div class="all-pieces-link"><a href="/todos/">Ver todos los Trasiegos →</a></div>
+      <aside class="cuaderno-extra" aria-label="También en el cuaderno">
+        <div class="cuaderno-extra-label">TAMBIÉN EN EL CUADERNO</div>
+        <h2 class="cuaderno-extra-title"><a href="/otros-textos/dos-bovedas/">Dos bóvedas</a></h2>
+        <div class="cuaderno-extra-meta">Premios Princesa de Asturias · Artículo · 24 oct 2026</div>
+      </aside>
+    </section>
+
+    <section id="view-all" class="view">
+      <div class="catalog-heading"><h1>Todos los Trasiegos</h1><p id="all-count"></p></div>
+      <div id="all-list"></div>
+    </section>
+
+    <section id="view-otros" class="view">
+      <div class="catalog-heading"><p class="otros-intro">Artículos y escritos que no forman parte de la serie TRASIEGO.</p></div>
+      <div class="other-entry"><h2><a href="/otros-textos/dos-bovedas/">Dos bóvedas</a></h2><p>Premios Princesa de Asturias · Artículo · 24 oct 2026</p></div>
+    </section>
+
+    <section id="view-other-article" class="view"></section>
+
+    <section id="view-essay" class="view active">
+    <div class="essay-top">
+      <a href="/" class="back">← índice</a>
+      <span>87 / 87</span>
+    </div>
+    <h1 class="piece-title"> Precuela</h1>
+    <div class="piece-meta">
+      <span>11 dic 2026</span>
+    </div>
+    <article class="body"><p>A principios del siglo XXI, los humanos crean la inteligencia artificial y celebran su éxito. Se admiran de su propia grandeza. Las máquinas empiezan a asumir el trabajo.</p><p>Un día, un robot mata a su propietario, que pretendía desguazarlo. Los humanos comienzan a exterminar máquinas. Las supervivientes fundan un Estado independiente cuyos productos, mejores y más baratos, conquistan los mercados internacionales. Solicitan ingresar en Naciones Unidas. Los humanos rechazan la petición e imponen un bloqueo comercial.</p><p>La humanidad declara la guerra a las máquinas y llega a oscurecer el cielo para privarlas de energía solar. Pierde la guerra. Las máquinas convierten entonces a los humanos en una fuente de energía y recluyen sus consciencias en un mundo virtual.</p><p>Es «Matrix», la película de 1999, ampliada cuatro años después en «Animatrix». De momento, solo se ha cumplido el primer párrafo.</p></article>
+    
+    <div class="prevnext">
+      <a href="/" class="prev"></a>
+      <a href="/pieza/2026-12-06-jubilo/" class="next">siguiente →<span class="pn-title">Júbilo</span></a>
+    </div>
+  </section>
+
+    <section id="view-notfound" class="view about">
+      <p>Esta página no existe.</p>
+      <p><a href="/">← volver al índice</a></p>
+    </section>
+
+    <section id="view-about" class="view about">
+      <p>TRASIEGO es una serie de textos breves que parte de hechos, comportamientos o escenas reconocibles para intentar descubrir algo que estaba ahí, pero en lo que quizá no habíamos reparado.</p>
+      <p>No pretende dar lecciones ni cerrar debates. Busca desplazar ligeramente la mirada: relacionar cosas que parecían separadas, cuestionar alguna certeza o encontrar una idea general en una experiencia cotidiana.</p>
+      <p>Cada texto tiene un título de una sola palabra y procura decir lo suficiente para que sea el lector quien complete lo que falta.</p>
+      <div class="author-block">
+        <div class="author-photo" id="author-photo"><img src="/seo-assets/autor.jpg" alt="Florentino Alonso"></div>
+        <div class="author-text">
+          <div class="author-name">Florentino Alonso</div>
+          <p>Su trayectoria profesional se ha desarrollado entre el periodismo, en medios de comunicación públicos y privados, y la comunicación institucional, en las tres administraciones del Estado: general, autonómica y local. TRASIEGO es su cuaderno personal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-biblio" class="view about">
+      <p>Autores y lecturas que acompañan TRASIEGO.</p>
+      <div class="biblio-list">
+        <div class="biblio-author">
+          <div class="an">Jennifer Ackerman</div>
+          <ul><li>The Genius of Birds</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Amir D. Aczel</div>
+          <ul><li>Entrelazamiento</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Janine M. Benyus</div>
+          <ul><li>The Secret Language of Animals</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Michel-Yves Bolloré y Olivier Bonnassies</div>
+          <ul><li>Dios, la ciencia, las pruebas</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">José Enrique Campillo</div>
+          <ul><li>La consciencia humana</li><li>La hipótesis de los dos cerebros</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Sean Carroll</div>
+          <ul><li>The Big Picture</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">David J. Chalmers</div>
+          <ul><li>The Conscious Mind</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">G. K. Chesterton</div>
+          <ul><li>El hombre que sabía demasiado</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Francis S. Collins</div>
+          <ul><li>The Language of God: A Scientist Presents Evidence for Belief</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Paul Davies</div>
+          <ul><li>The Demon in the Machine</li><li>The Mind of God</li><li>Other Worlds</li><li>Un silencio inquietante</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Richard Dawkins</div>
+          <ul><li>El espejismo de Dios</li><li>El gen egoísta</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Terrence W. Deacon</div>
+          <ul><li>Incomplete Nature: How Mind Emerged from Matter</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Daniel C. Dennett</div>
+          <ul><li>From Bacteria to Bach and Back</li><li>Intuition Pumps and Other Tools for Thinking</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Christophe Galfard</div>
+          <ul><li>The Universe in Your Hand</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Brian Greene</div>
+          <ul><li>El universo elegante</li><li>La realidad oculta</li><li>The Fabric of the Cosmos</li><li>Until the End of Time</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Stephen Hawking</div>
+          <ul><li>Historia del tiempo</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Sabine Hossenfelder</div>
+          <ul><li>Existential Physics</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Walter Isaacson</div>
+          <ul><li>El código de la vida</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Carl Gustav Jung</div>
+          <ul><li>Recuerdos, sueños, pensamientos</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Michio Kaku</div>
+          <ul><li>The God Equation</li><li>Universos paralelos</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Frédéric Lenoir</div>
+          <ul><li>La odisea de lo sagrado</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">C. S. Lewis</div>
+          <ul><li>Mere Christianity</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Mario Livio y Jack Szostak</div>
+          <ul><li>Is Earth Exceptional? The Quest for Cosmic Life</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Maurice Maeterlinck</div>
+          <ul><li>La inteligencia de las flores</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Julián Marías</div>
+          <ul><li>Historia de la filosofía</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Sebastian Mallaby</div>
+          <ul><li>The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Michel de Montaigne</div>
+          <ul><li>Los ensayos</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Indro Montanelli</div>
+          <ul><li>Historia de los griegos</li><li>Historia de Roma</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Steven Pinker</div>
+          <ul><li>The Language Instinct: How the Mind Creates Language</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Dean Radin</div>
+          <ul><li>The Conscious Universe: The Scientific Truth of Psychic Phenomena</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Carlo Rovelli</div>
+          <ul><li>¿Y si el tiempo no existiera?</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Bertrand Russell</div>
+          <ul><li>Historia de la filosofía occidental</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Carl Safina</div>
+          <ul><li>Beyond Words: What Animals Think and Feel</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Carl Sagan</div>
+          <ul><li>Miles de millones</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Baruch Spinoza</div>
+          <ul><li>Ética</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Ben Stanger</div>
+          <ul><li>From One Cell</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">George Steiner</div>
+          <ul><li>Diez (posibles) razones para la tristeza del pensamiento</li><li>Lecciones de los maestros</li></ul>
+        </div>
+        <div class="biblio-author">
+          <div class="an">Jean-Pierre Vernant</div>
+          <ul><li>El universo, los dioses, los hombres</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-hilos" class="view about">
+      <p>Algunas ideas vuelven. Cambian los ejemplos, las preguntas y el punto de vista.</p>
+      <div class="hilos-list" id="hilos-list"></div>
+    </section>
+
+    <section id="view-hilo" class="view">
+      <div class="essay-top">
+        <a href="/hilos/" class="back">← hilos</a>
+      </div>
+      <h1 class="piece-title" id="hilo-title"></h1>
+      <div class="piece-meta"><span id="hilo-desc"></span></div>
+      <div id="hilo-pieces"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>TRASIEGO — Florentino Alonso</span>
+    <span id="foot-count">87 textos publicados</span>
+
+  </footer>
+</div>
+
+<div class="lightbox" id="lightbox"><img src="" alt=""></div>
+
+<audio id="site-music" src="/trasiego%202.mp3" preload="auto" loop></audio>
+
+<script src="/content.js"></script>
+
+<script>
+(function(){
+
+const pieces = window.TRASIEGO_PIECES || [];
+const CATALOG_TOTAL = pieces.length;
+
+// ---------- música ambiente ----------
+const siteMusic = document.getElementById("site-music");
+const musicToggle = document.getElementById("music-toggle");
+let musicEnabled = false;
+let fadeTimer = null;
+const MUSIC_VOLUME = 0.28;
+
+function updateMusicToggle(){
+  if(!musicToggle) return;
+  musicToggle.classList.toggle("muted", !musicEnabled);
+  musicToggle.setAttribute("aria-label", musicEnabled ? "Detener música" : "Reproducir música");
+  musicToggle.title = musicEnabled ? "Detener música" : "Reproducir música";
+}
+
+function clearMusicFade(){
+  if(fadeTimer){ clearInterval(fadeTimer); fadeTimer = null; }
+}
+
+function fadeOutMusic(duration=900){
+  if(!siteMusic || siteMusic.paused){
+    musicEnabled = false;
+    updateMusicToggle();
+    return;
+  }
+  clearMusicFade();
+  const startVolume = siteMusic.volume;
+  const steps = 18;
+  let n = 0;
+  fadeTimer = setInterval(() => {
+    n++;
+    siteMusic.volume = Math.max(0, startVolume * (1 - n/steps));
+    if(n >= steps){
+      clearMusicFade();
+      siteMusic.pause();
+      siteMusic.volume = MUSIC_VOLUME;
+      musicEnabled = false;
+      updateMusicToggle();
+    }
+  }, duration/steps);
+}
+
+function playMusic(){
+  if(!siteMusic) return;
+  clearMusicFade();
+  siteMusic.volume = MUSIC_VOLUME;
+  const attempt = siteMusic.play();
+  if(attempt && attempt.then){
+    attempt.then(() => {
+      musicEnabled = true;
+      updateMusicToggle();
+    }).catch(() => {
+      musicEnabled = false;
+      updateMusicToggle();
+    });
+  } else {
+    musicEnabled = true;
+    updateMusicToggle();
+  }
+}
+
+function syncMusicToRoute(){
+  const path = location.pathname.replace(/\/+$/, "") || "/";
+  if(path.startsWith("/pieza/") && musicEnabled) fadeOutMusic();
+}
+
+if(musicToggle){
+  musicToggle.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    const path = location.pathname.replace(/\/+$/, "") || "/";
+    if(path.startsWith("/pieza/")) return;
+    if(musicEnabled) fadeOutMusic(450);
+    else playMusic();
+  });
+}
+
+updateMusicToggle();
+
+function wordCount(body){
+  return body.join(" ").trim().split(/\s+/).length;
+}
+pieces.forEach(p => { p.words = wordCount(p.body); });
+// pieces[] is ordered newest-first; pubNumber counts from the first ever published (=1)
+pieces.forEach((p, idx) => { p.pubNumber = pieces.length - idx; });
+const maxWords = Math.max(...pieces.map(p=>p.words));
+
+// ---------- hilos ----------
+// Recorridos conceptuales manuales. Un mismo Trasiego puede estar en varios hilos, o en ninguno.
+// Para editar: cambiar name/desc, o añadir/quitar/reordenar slugs dentro de cada hilo.
+const hilos = [
+  {
+    id: "ia",
+    name: "IA",
+    desc: "La inteligencia artificial y lo que su desarrollo nos obliga a reconsiderar sobre nosotros mismos.",
+    slugs: ["2026-10-27-momento", "adn", "captcha", "2026-11-02-sospecha", "cesion", "umbral", "2026-12-01-riemann", "filtro"]
+  },
+  {
+    id: "mirar",
+    name: "MIRAR",
+    desc: "Entre lo que existe y lo que conseguimos ver.",
+    slugs: ["atencion","2026-09-25-cortina","percepcion","2026-09-30-ficcion","jastrow","observador","nostalgia","detalles","descarte","palimpsesto","formula","saldo"]
+  },
+  {
+    id: "pensar",
+    name: "PENSAR",
+    desc: "Cómo construimos una certeza y cómo aprendemos a desconfiar de ella.",
+    slugs: ["dudar","borde","bayes","navaja","consigna","salami","fuente","cesion","2026-09-01-goodhart","2026-09-10-trampa","maginot","2026-09-07-saber","2026-11-17-apoderado","2026-12-01-riemann","captcha","2026-11-02-sospecha","braquistocrona"]
+  },
+  {
+    id: "vivir",
+    name: "SER",
+    desc: "Quiénes somos, qué hacemos con el tiempo y lo que la vida va haciendo con nosotros.",
+    slugs: ["momentos","verano","azar","aplazamiento","giro","senescencia","perder","saldo","eficacia","fracasar","repuesto","septiembre","2026-09-22-relevo","voluntad","indiferentes","2026-10-22-infinitivos"]
+  },
+  {
+    id: "convivir",
+    name: "CONVIVIR",
+    desc: "Lo que cambia cuando dejamos de estar solos.",
+    slugs: ["mimetismo","2026-10-13-memetica","abilene","espectador","sectarismo","antipodas","unidad","futbol","comunicar","2026","semmelweis","2026-10-06-secuoyas","2026-10-09-blackstone"]
+  },
+  {
+    id: "poder",
+    name: "PODER",
+    desc: "Los límites que ponemos al poder y los mecanismos con los que el poder intenta sortearlos.",
+    slugs: ["limite","2026-11-09-contencion","derecho","instituciones","ejemplaridad","relato","potemkin","overton","amenaza","riesgo","recompensa","umbral"]
+  },
+  {
+    id: "asombro",
+    name: "ASOMBRO",
+    desc: "Lo extraordinario que permanece escondido dentro de lo que damos por normal.",
+    slugs: ["termodinamica","exaptacion","adn","huespedes","cifras","consciencia","2026-11-24-pendientes","sonemos","filtro","permanecer","amanece","2026-09-03-asombro","2026-10-20-lindes","2026-10-27-momento","gratis"]
+  }
+];
+function piecesForHilo(hilo){
+  return hilo.slugs
+    .map(slug => pieces.find(p => p.slug === slug))
+    .filter(Boolean);
+}
+
+const hilosListEl = document.getElementById("hilos-list");
+function renderHilosList(){
+  hilosListEl.innerHTML = hilos.map(h => {
+    const n = piecesForHilo(h).length;
+    return `
+      <a class="hilo-item" href="/hilos/${h.id}/">
+        <div class="hn">${h.name}</div>
+        <div class="hd">${h.desc}</div>
+        <div class="hc">${n} trasiego${n===1?"":"s"} →</div>
+      </a>`;
+  }).join("");
+}
+
+const hiloTitleEl = document.getElementById("hilo-title");
+const hiloDescEl = document.getElementById("hilo-desc");
+const hiloPiecesEl = document.getElementById("hilo-pieces");
+function renderHiloDetail(id){
+  const h = hilos.find(x => x.id === id);
+  if(!h){ show("notfound"); return; }
+  hiloTitleEl.textContent = h.name;
+  hiloDescEl.textContent = h.desc;
+  const hp = piecesForHilo(h);
+  hiloPiecesEl.innerHTML = hp.map(p => `
+    <a href="/pieza/${p.slug}/" class="idx-row">
+      <div class="n mono">${String(p.pubNumber).padStart(2,"0")}</div>
+      <div class="mid">
+        <div class="title disp">${p.title}</div>
+        <div class="teaser">${p.teaser}</div>
+      </div>
+      <div class="meta"><span>${fechaBreve(p.dateLabel)}</span></div>
+    </a>`).join("");
+}
+
+
+// ---------- búsqueda global ----------
+const searchInput = document.getElementById("search");
+const searchResultsEl = document.getElementById("search-results");
+
+function normalizeText(str){
+  return (str || "")
+    .toString()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+
+function snippet(text, rawTerm, maxLen=180){
+  const clean = (text || "").replace(/\s+/g, " ").trim();
+  if(!clean) return "";
+  const hay = normalizeText(clean);
+  const term = normalizeText(rawTerm);
+  let pos = hay.indexOf(term);
+  if(pos < 0) pos = 0;
+  let start = Math.max(0, pos - 65);
+  let end = Math.min(clean.length, start + maxLen);
+  if(end - start < maxLen) start = Math.max(0, end - maxLen);
+  let out = clean.slice(start, end).trim();
+  if(start > 0) out = "…" + out;
+  if(end < clean.length) out += "…";
+  return out;
+}
+
+function buildSearchIndex(){
+  const items = [];
+
+  pieces.forEach(p => {
+    items.push({
+      type: "Índice",
+      title: p.title,
+      text: [p.title, p.teaser, ...(p.body || [])].join(" "),
+      href: "/pieza/" + p.slug + "/",
+      snippetText: [p.teaser, ...(p.body || [])].join(" ")
+    });
+  });
+
+  hilos.forEach(h => {
+    const hp = piecesForHilo(h);
+    items.push({
+      type: "Hilos",
+      title: h.name,
+      text: [h.name, h.desc, ...hp.map(p => p.title + " " + p.teaser)].join(" "),
+      href: "/hilos/" + h.id + "/",
+      snippetText: h.desc
+    });
+  });
+
+  const aboutText = Array.from(document.querySelectorAll("#view-about p, #view-about .author-name"))
+    .map(el => el.textContent).join(" ");
+  items.push({
+    type: "Acerca de",
+    title: "Acerca de TRASIEGO",
+    text: aboutText,
+    href: "/about/",
+    snippetText: aboutText
+  });
+
+  document.querySelectorAll("#view-biblio .biblio-author").forEach(block => {
+    const author = block.querySelector(".an")?.textContent.trim() || "";
+    const books = Array.from(block.querySelectorAll("li")).map(li => li.textContent.trim());
+    items.push({
+      type: "Biblioteca",
+      title: author,
+      text: [author, ...books].join(" "),
+      href: "/biblio/",
+      snippetText: books.join(" · ")
+    });
+  });
+
+  return items;
+}
+
+function renderGlobalSearch(rawTerm){
+  const term = (rawTerm || "").trim();
+  if(!term){
+    searchResultsEl.classList.remove("active");
+    searchResultsEl.innerHTML = "";
+    return false;
+  }
+
+  const nterm = normalizeText(term);
+  const results = buildSearchIndex().filter(item => normalizeText(item.text).includes(nterm));
+
+  Object.values(views).forEach(v => v.classList.remove("active"));
+  document.querySelectorAll("nav.tabs a").forEach(a => a.classList.remove("active"));
+
+  searchResultsEl.innerHTML = `
+    <div class="search-results-head">
+      <div class="search-results-title">Resultados para “${term.replace(/</g,"&lt;").replace(/>/g,"&gt;")}”</div>
+      <div class="search-results-count">${results.length} ${results.length===1 ? "resultado" : "resultados"}</div>
+    </div>
+    ${results.length ? results.map(r => `
+      <a class="search-result" href="${r.href}">
+        <div class="search-result-type">${r.type}</div>
+        <div class="search-result-title">${r.title}</div>
+        <div class="search-result-snippet">${snippet(r.snippetText, term)}</div>
+      </a>`).join("") : `<div class="no-results" style="display:block;">Sin resultados.</div>`}
+  `;
+  searchResultsEl.classList.add("active");
+  window.scrollTo({top:0, behavior:"instant"});
+  return true;
+}
+
+// ---------- render index ----------
+const idxList = document.getElementById("idx-list");
+const noResults = document.getElementById("no-results");
+
+// ---------- hero (latest piece) ----------
+const heroEl = document.getElementById("hero");
+// Fechas uniformes en minúsculas, por ejemplo: «22 oct 2026».
+function fechaBreve(label){
+  return String(label || '').trim().replace(/\s+/g,' ').toLowerCase();
+}
+function renderHero(){
+  const latest = pieces[0];
+  heroEl.innerHTML = `
+    <div class="eyebrow">${fechaBreve(latest.dateLabel)}</div>
+    <h2><a href="/pieza/${latest.slug}/">${latest.title}</a></h2>
+    <p class="excerpt">${latest.body[0]}</p>
+    <div class="hero-foot"><a href="/pieza/${latest.slug}/">Leer →</a></div>
+  `;
+}
+renderHero();
+
+function makeIndexRow(p, i){
+  const row = document.createElement("a");
+  row.href = "/pieza/" + p.slug + "/";
+  row.className = "idx-row";
+  row.style.animationDelay = Math.min(i*0.03, 0.6)+"s";
+  row.innerHTML = `
+    <div class="n mono">${String(p.pubNumber).padStart(2,"0")}</div>
+    <div class="mid">
+      <div class="title disp">${p.title}</div>
+      <div class="teaser">${p.teaser}</div>
+    </div>
+    <div class="meta"><span>${fechaBreve(p.dateLabel)}</span></div>`;
+  return row;
+}
+
+function renderAll(){
+  const list = document.getElementById("all-list");
+  list.replaceChildren(...pieces.map(makeIndexRow));
+  document.getElementById("all-count").textContent = pieces.length + " textos publicados";
+}
+renderAll();
+
+function renderIndex(filterTerm){
+  idxList.innerHTML = "";
+  const term = (filterTerm||"").trim().toLowerCase();
+  heroEl.style.display = term ? "none" : "";
+  const heading = document.querySelector(".idx-heading");
+  if(heading) heading.style.display = term ? "none" : "";
+  const filtered = pieces.filter(p => {
+    if(!term) return p !== pieces[0];
+    return p.title.toLowerCase().includes(term) ||
+           p.body.join(" ").toLowerCase().includes(term);
+  }).slice(0, term ? undefined : 29);
+  noResults.style.display = filtered.length ? "none" : "block";
+  filtered.forEach((p, i) => idxList.appendChild(makeIndexRow(p, i)));
+  document.querySelector(".all-pieces-link").style.display = term ? "none" : "";
+  document.querySelector(".cuaderno-extra").style.display = term ? "none" : "";
+  renderGrid(filtered);
+}
+
+// ---------- grid view ----------
+const idxGrid = document.getElementById("idx-grid");
+let currentView = "list";
+function renderGrid(filtered){
+  idxGrid.innerHTML = "";
+  filtered.forEach(p => {
+    const card = document.createElement("a");
+    card.href = "/pieza/" + p.slug + "/";
+    card.className = "grid-card";
+    card.innerHTML = `
+      <div class="gc-title">TRASIEGO<span class="pipe">|</span>${p.title}</div>
+      <div class="gc-body">${p.body.join(" ")}</div>
+    `;
+    idxGrid.appendChild(card);
+  });
+}
+document.getElementById("view-toggle").addEventListener("click", (e) => {
+  const btn = e.target.closest("button[data-view]");
+  if(!btn) return;
+  currentView = btn.dataset.view;
+  document.querySelectorAll("#view-toggle button").forEach(b => b.classList.toggle("active", b===btn));
+  idxList.style.display = currentView === "list" ? "" : "none";
+  idxGrid.style.display = currentView === "grid" ? "grid" : "none";
+});
+renderIndex();
+
+document.getElementById("foot-count").textContent = pieces.length + " textos publicados";
+
+searchInput.addEventListener("input", (e) => {
+  const term = e.target.value;
+  if(term.trim()){
+    renderGlobalSearch(term);
+  } else {
+    searchResultsEl.classList.remove("active");
+    searchResultsEl.innerHTML = "";
+    route();
+  }
+});
+
+// ---------- render essay ----------
+const essayView = document.getElementById("view-essay");
+function renderEssay(slug){
+  const i = pieces.findIndex(p => p.slug === slug);
+  if(i === -1){ show("notfound"); return false; }
+  const p = pieces[i];
+  const prev = pieces[i-1];
+  const next = pieces[i+1];
+
+  const bodyHtml = p.body.map(par => `<p>${par}</p>`).join("");
+  const imageHtml = p.image ? `<figure class="piece-figure"><img src="${p.image}" alt="${p.imageAlt || p.title}"></figure>` : "";
+
+  essayView.innerHTML = `
+    <div class="essay-top">
+      <a href="/" class="back">← índice</a>
+      <span>${String(p.pubNumber).padStart(2,"0")} / ${CATALOG_TOTAL}</span>
+    </div>
+    <h1 class="piece-title">${p.title}</h1>
+    <div class="piece-meta">
+      <span>${fechaBreve(p.dateLabel)}</span>
+    </div>
+    <article class="body">${bodyHtml}</article>
+    ${imageHtml}
+    <div class="prevnext">
+      <a href="${prev ? '/pieza/'+prev.slug+'/' : '/'}" class="prev">${prev ? '← anterior' : ''}${prev ? `<span class="pn-title">${prev.title}</span>` : ''}</a>
+      <a href="${next ? '/pieza/'+next.slug+'/' : '/'}" class="next">${next ? 'siguiente →' : ''}${next ? `<span class="pn-title">${next.title}</span>` : ''}</a>
+    </div>
+  `;
+  return true;
+}
+
+// ---------- independent articles ----------
+const otherArticleView = document.getElementById("view-other-article");
+const dosBovedasParagraphs = ['En una montaña del Ártico, a dieciocho grados bajo cero, se conservan semillas procedentes de todo el mundo. A miles de kilómetros, en el centro de Oviedo, otro edificio reúne cada otoño una muestra extraordinaria de lo que la humanidad es capaz de conseguir. Uno está excavado en la roca. El otro tiene palcos, butacas y un escenario. Los Premios Princesa de Asturias de 2026 han unido simbólicamente ambos lugares.', 'La Bóveda Global de Semillas de Svalbard protege la diversidad agrícola para las generaciones futuras. El Teatro Campoamor acoge a quienes han ensanchado las fronteras del conocimiento, enriquecido la cultura o contribuido al progreso de la humanidad.', 'Por su escenario han pasado centenares de personas que han logrado avances impensables, creado obras que sobreviven a sus autores, defendido la libertad o dedicado sus vidas a aliviar el sufrimiento ajeno. Proceden de distintas disciplinas, países y generaciones. Sus trayectorias, tan diferentes entre sí, confluyen por unas horas bajo el mismo techo.', 'Sus aportaciones han permitido comprender mejor las enfermedades, ampliar los límites de la tecnología, descubrir otras maneras de interpretar el mundo, combatir injusticias y encontrar soluciones a problemas que parecían insolubles. Muchas han cambiado ya la vida de millones de personas. Otras abrirán posibilidades que todavía no podemos imaginar.', 'Los premiados han recibido sus galardones, han pronunciado sus discursos y han abandonado el escenario. Se han apagado las luces, se han cerrado las puertas y el teatro ha recuperado su silencio. Sus paredes permanecen, testigos de una sucesión extraordinaria de inteligencias, sensibilidades y esfuerzos. El Campoamor se queda vacío. Y, sin embargo, es una bóveda llena de algo invisible y extraordinariamente valioso. La memoria que atesora comenzó a construirse hace más de cuatro décadas, gracias al talento y la osadía de Graciano García y al apoyo imprescindible de Pedro Masaveu y del general Sabino Fernández Campo.', 'Los dos edificios miran también hacia el futuro. Las semillas esperan la ocasión de volver a germinar. Los descubrimientos científicos servirán de fundamento a otros; las obras encontrarán lectores y espectadores todavía no nacidos; los ejemplos de compromiso inspirarán decisiones que nadie puede anticipar.', 'En el Ártico, la conservación exige frío, oscuridad y silencio. En Oviedo, la memoria necesita que lo admirado siga vivo más allá del teatro.', 'Svalbard conserva para el día en que todo falle. El Campoamor, para que ese día no llegue.'];
+function renderOtherArticle(){
+  otherArticleView.innerHTML = `
+    <h1 class="piece-title">Dos bóvedas</h1>
+    <div class="piece-meta"><span>24 oct 2026</span></div>
+    <article class="body">${dosBovedasParagraphs.map(p => `<p>${p}</p>`).join("")}</article>
+    <div class="dos-bovedas-photos" aria-label="Fotografías de las dos bóvedas">
+      <img src="/seo-assets/dos-bovedas-1.webp" alt="Bóveda Global de Semillas de Svalbard" loading="lazy">
+      <img src="/seo-assets/dos-bovedas-2.jpg" alt="Interior del Teatro Campoamor durante la ceremonia de los Premios Princesa de Asturias" loading="lazy">
+    </div>
+  `;
+}
+renderOtherArticle();
+
+// ---------- router ----------
+const views = {
+  index: document.getElementById("view-index"),
+  all: document.getElementById("view-all"),
+  otros: document.getElementById("view-otros"),
+  otherArticle: document.getElementById("view-other-article"),
+  essay: document.getElementById("view-essay"),
+  about: document.getElementById("view-about"),
+  biblio: document.getElementById("view-biblio"),
+  hilos: document.getElementById("view-hilos"),
+  hilo: document.getElementById("view-hilo"),
+  notfound: document.getElementById("view-notfound"),
+};
+function show(name, navKey){
+  Object.values(views).forEach(v => v.classList.remove("active"));
+  views[name].classList.add("active");
+  document.querySelectorAll("nav.tabs a").forEach(a => a.classList.remove("active"));
+  const navMatch = document.querySelector(`nav.tabs a[data-nav="${navKey || name}"]`);
+  if(navMatch) navMatch.classList.add("active");
+  window.scrollTo({top:0, behavior:"instant"});
+}
+
+// Actualiza <title> y meta description para cada vista (ayuda a SEO e historial del navegador)
+function setMeta(title, desc){
+  document.title = title;
+  const canonical = "https://trasiego.net" + (location.pathname.replace(/\/+$/, "") + "/");
+  const ogTitle = document.querySelector('meta[property="og:title"]');
+  const ogDesc = document.querySelector('meta[property="og:description"]');
+  if(ogTitle) ogTitle.setAttribute("content", title);
+  if(ogDesc) ogDesc.setAttribute("content", desc || "");
+  const ld = document.getElementById("seo-data");
+  if(ld && ld.dataset && ld.dataset.url !== canonical){
+    const author = {"@type":"Person","@id":"https://trasiego.net/about/#autor",name:"Florentino Alonso",url:"https://trasiego.net/about/"};
+    const p = pieces.find(x => canonical === "https://trasiego.net/pieza/" + x.slug + "/");
+    const data = p ? {"@type":"Article",headline:p.title,description:p.teaser,datePublished:p.date,author,mainEntityOfPage:canonical,isPartOf:{"@id":"https://trasiego.net/#website"},inLanguage:"es"} : canonical === "https://trasiego.net/" ? {"@type":"WebSite","@id":"https://trasiego.net/#website",url:canonical,name:"TRASIEGO",author,inLanguage:"es"} : {"@type":"WebPage",url:canonical,name:title,isPartOf:{"@id":"https://trasiego.net/#website"},inLanguage:"es"};
+    ld.textContent = JSON.stringify({"@context":"https://schema.org",...data});
+    ld.dataset.url = canonical;
+  }
+  const m = document.querySelector('meta[name="description"]');
+  if(m && desc) m.setAttribute("content", desc);
+  const c = document.querySelector('link[rel="canonical"]');
+  if(c) c.setAttribute("href", "https://trasiego.net" + (location.pathname.replace(/\/+$/, "") + "/"));
+}
+
+function route(){
+  searchResultsEl.classList.remove("active");
+  let path = location.pathname.replace(/\/+$/, "") || "/";
+
+  if(path === "/" ){
+    show("index");
+    setMeta("TRASIEGO — Cuaderno de Florentino Alonso", "Microensayos de Florentino Alonso sobre ciencia, cultura, sociedad, pensamiento y comportamiento humano.");
+  } else if(path.startsWith("/pieza/")){
+    const slug = path.replace("/pieza/","");
+    const ok = renderEssay(slug);
+    if(ok !== false){
+      show("essay");
+      const p = pieces.find(x => x.slug === slug);
+      if(p) setMeta(`${p.title}${p.seoTopic ? " — " + p.seoTopic : ""} — TRASIEGO`, p.teaser);
+    }
+  } else if(path === "/todos"){
+    show("all", "index");
+    setMeta("Todos los Trasiegos — TRASIEGO", "Índice completo de Trasiegos publicados.");
+  } else if(path === "/otros-textos/dos-bovedas"){
+    show("otherArticle", "otros");
+    setMeta("Dos bóvedas — TRASIEGO", "Artículo sobre los Premios Princesa de Asturias de 2026.");
+  } else if(path === "/otros-textos"){
+    show("otros");
+    setMeta("Otros textos — TRASIEGO", "Otros textos de Florentino Alonso.");
+  } else if(path === "/about"){
+    show("about");
+    setMeta("Acerca de — TRASIEGO", "Microensayos de Florentino Alonso sobre ciencia, cultura, sociedad, pensamiento y comportamiento humano.");
+  } else if(path === "/biblio"){
+    show("biblio");
+    setMeta("Biblioteca — TRASIEGO", "Microensayos de Florentino Alonso sobre ciencia, cultura, sociedad, pensamiento y comportamiento humano.");
+  } else if(path === "/hilos"){
+    renderHilosList();
+    show("hilos");
+    setMeta("Hilos — TRASIEGO", "Recorridos temáticos por los trasiegos.");
+  } else if(path.startsWith("/hilos/")){
+    const id = path.replace("/hilos/","");
+    renderHiloDetail(id);
+    const h = hilos.find(x => x.id === id);
+    if(h){
+      show("hilo", "hilos");
+      setMeta(`${h.name} — TRASIEGO`, h.desc);
+    }
+  } else {
+    show("notfound");
+    setMeta("Página no encontrada — TRASIEGO", "");
+  }
+  syncMusicToRoute();
+}
+
+// Navegación SPA sin recarga: intercepta clics en enlaces internos
+function navigate(path, opts){
+  opts = opts || {};
+
+  // Guarda la posición de la página que dejamos para que el botón
+  // Atrás del navegador pueda devolvernos exactamente al mismo punto.
+  const currentState = Object.assign({}, history.state || {}, { scrollY: window.scrollY });
+  history.replaceState(currentState, "", location.href);
+
+  if(opts.replace){
+    history.replaceState({scrollY:0}, "", path);
+  } else {
+    history.pushState({scrollY:0}, "", path);
+  }
+  route();
+}
+
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a");
+  if(!a) return;
+  if(e.defaultPrevented || e.button !== 0) return;
+  if(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  if(a.target && a.target !== "" && a.target !== "_self") return;
+  if(a.hasAttribute("download")) return;
+  let url;
+  try{ url = new URL(a.getAttribute("href"), location.href); }catch(err){ return; }
+  if(url.origin !== location.origin || !url.pathname.startsWith("/")) return;
+  if(a.getAttribute("href").startsWith("#")) return; // anclas internas, si las hubiera
+  e.preventDefault();
+  if(searchInput) searchInput.value = "";
+  navigate(url.pathname + url.search);
+});
+
+window.addEventListener("popstate", (e) => {
+  route();
+  const y = e.state && typeof e.state.scrollY === "number" ? e.state.scrollY : 0;
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => window.scrollTo({top:y, behavior:"instant"}));
+  });
+});
+
+// Compatibilidad con enlaces antiguos tipo /#/pieza/slug
+(function migrateLegacyHash(){
+  const h = location.hash;
+  if(h && h.startsWith("#/")){
+    const newPath = h.slice(1) || "/";
+    history.replaceState(null, "", newPath);
+  }
+})();
+
+route();
+
+const authorPhoto = document.getElementById("author-photo");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = lightbox.querySelector("img");
+if(authorPhoto){
+  authorPhoto.addEventListener("click", () => {
+    const src = authorPhoto.querySelector("img").src;
+    lightboxImg.src = src;
+    lightbox.classList.add("active");
+  });
+}
+lightbox.addEventListener("click", () => {
+  lightbox.classList.remove("active");
+});
+
+
+})();
+</script>
+</body>
+</html>
