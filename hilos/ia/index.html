@@ -824,6 +824,14 @@
         <div class="teaser">Enrico Fermi nos dejó una pregunta que aún resuena.</div>
       </div>
       <div class="meta"><span>23 feb 2026</span></div>
+    </a>
+    <a href="/pieza/2026-12-11-precuela/" class="idx-row">
+      <div class="n mono">87</div>
+      <div class="mid">
+        <div class="title disp"> Precuela</div>
+        <div class="teaser">A principios del siglo XXI, los humanos crean la inteligencia artificial y celebran su éxito.</div>
+      </div>
+      <div class="meta"><span>11 dic 2026</span></div>
     </a></div>
     </section>
   </main>
@@ -941,7 +949,7 @@ const hilos = [
     id: "ia",
     name: "IA",
     desc: "La inteligencia artificial y lo que su desarrollo nos obliga a reconsiderar sobre nosotros mismos.",
-    slugs: ["2026-10-27-momento", "adn", "captcha", "2026-11-02-sospecha", "cesion", "umbral", "2026-12-01-riemann", "filtro"]
+    slugs: ["2026-10-27-momento", "adn", "captcha", "2026-11-02-sospecha", "cesion", "umbral", "2026-12-01-riemann", "filtro", "precuela"]
   },
   {
     id: "mirar",
@@ -982,7 +990,7 @@ const hilos = [
 ];
 function piecesForHilo(hilo){
   return hilo.slugs
-    .map(slug => pieces.find(p => p.slug === slug))
+    .map(slug => pieces.find(p => p.slug === slug || (slug === "precuela" && p.title.trim().toLowerCase() === "precuela")))
     .filter(Boolean);
 }
 

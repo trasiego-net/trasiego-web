@@ -876,7 +876,7 @@ const hilos = [
     id: "ia",
     name: "IA",
     desc: "La inteligencia artificial y lo que su desarrollo nos obliga a reconsiderar sobre nosotros mismos.",
-    slugs: ["2026-10-27-momento", "adn", "captcha", "2026-11-02-sospecha", "cesion", "umbral", "2026-12-01-riemann", "filtro"]
+    slugs: ["2026-10-27-momento", "adn", "captcha", "2026-11-02-sospecha", "cesion", "umbral", "2026-12-01-riemann", "filtro", "precuela"]
   },
   {
     id: "mirar",
@@ -917,7 +917,7 @@ const hilos = [
 ];
 function piecesForHilo(hilo){
   return hilo.slugs
-    .map(slug => pieces.find(p => p.slug === slug))
+    .map(slug => pieces.find(p => p.slug === slug || (slug === "precuela" && p.title.trim().toLowerCase() === "precuela")))
     .filter(Boolean);
 }
 
