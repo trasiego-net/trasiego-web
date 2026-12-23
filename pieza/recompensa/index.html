@@ -454,7 +454,7 @@
   .other-entry p{color:var(--ink-mid);font-size:var(--t-subtitulo);line-height:1.55;margin-bottom:12px;}
   .other-read{color:var(--accent);font-weight:600;font-size:var(--t-meta);}
   .other-read:hover,.other-entry h2 a:hover{text-decoration:underline;}
-  .cuaderno-extra{margin-top:0;padding:28px 24px 24px;border-top:1px solid var(--rule);background:var(--card);font-family:'Space Grotesk',sans-serif;}
+  .cuaderno-extra{margin-top:36px;padding:28px 24px 24px;border-top:1px solid var(--rule);background:var(--card);font-family:'Space Grotesk',sans-serif;}
   .cuaderno-extra-label{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:var(--t-meta);font-weight:400;color:var(--faded);letter-spacing:0;margin-bottom:16px;}
   .cuaderno-extra-title{font-family:'Space Grotesk',sans-serif;font-size:var(--t-titulo-secundario);font-weight:600;margin:0 0 12px;}
   .cuaderno-extra-meta{font-family:'Newsreader',Georgia,serif;font-size:var(--t-subtitulo);font-weight:400;letter-spacing:normal;line-height:1.55;color:var(--ink-mid);margin-bottom:16px;}
@@ -514,7 +514,42 @@
   h1.piece-title{font-size:clamp(1.785rem,4.25vw,1.955rem);}
   #view-essay,#view-other-article{max-width:620px;margin-inline:auto;}
   .hero .excerpt,.idx-row .mid .teaser,.grid-card .gc-body{color:#45453f;}
-</style>
+
+.hero .eyebrow{background:none;color:var(--accent);padding:0;font-size:.95rem}
+.hero h2{font-size:clamp(2rem,4vw,2.7rem)}
+.idx-row .mid .teaser{max-width:62ch}
+nav.tabs{flex-wrap:wrap;gap:12px 18px;font-size:.92rem}
+.ruta{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 24px;color:var(--accent);font:1.26rem Georgia;margin:24px 0 34px;padding-bottom:19px;border-bottom:1px solid #004c602e}
+.ruta a:hover,.otra a:hover{text-decoration:underline}
+.et{font: .84rem monospace;text-transform:uppercase;letter-spacing:.09em;color:#356471}
+.otra{margin:4rem auto 1rem;max-width:720px;color:var(--accent)}
+.otra a{font:1.24rem Georgia;display:inline-block;margin:12px 24px 4px 0}
+.otra .ruta{border:0;margin:6px 0}
+.otra .ruta a{font:1rem monospace;margin:0}
+@media(max-width:850px){nav.tabs{display:flex!important;flex-wrap:wrap!important;font-size:.84rem;gap:12px 15px}nav.tabs .search-wrap{margin:0;width:100%}.ruta{gap:12px 17px;font-size:1.12rem}.idx-heading-row{align-items:center}.et{font-size:.76rem}}
+nav.tabs{font-size:1.125rem;column-gap:clamp(16px,calc(16vw - 106px),24px);margin-top:24px;letter-spacing:0}
+.et{font-size:1.125rem;letter-spacing:.045em;color:var(--accent)}
+@media(max-width:600px){nav.tabs,.et{font-size:1rem}.idx-heading-row{flex-wrap:wrap;gap:12px}}
+header.site .tagline{font-size:clamp(1rem,4.6vw,1.25rem);color:#205768}
+#view-index .ruta .et{padding:5px 10px;background:#d6e5e5;color:#004a5b}
+
+#view-biblio .guia{font:1.13rem/1.5 Georgia,serif;color:#345962;max-width:60ch}
+.biblio-author li+li{margin-top:14px}
+.biblio-author .nota{display:block;font:1.1rem/1.45 Georgia,serif;margin:6px 0;color:#494943}
+.biblio-author .lecturas{display:block;font:1.11rem/1.65 Georgia,serif;color:#004e61;margin:3px 0 6px}
+.lecturas span{font: .97rem/1.5 monospace;color:#45656d;margin-right:5px}
+.lecturas a{display:inline-block;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8daeb4}
+.lecturas a:hover{color:#111;text-decoration-color:currentColor}
+.biblio-author{overflow-wrap:anywhere}
+
+#view-index .ruta .cabHilos,.otra .ruta .cabHilos{font:600 1.08rem monospace;letter-spacing:.065em;color:#fff;background:var(--accent);padding:6px 12px}
+#view-index .ruta{column-gap:clamp(16px,3vw,30px);font-size:1.36rem}
+.idx-heading-row{justify-content:flex-end;margin:6px 0 0}
+#view-toggle button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:none;background:transparent;color:#637c80}
+#view-toggle button.active{color:var(--accent)}
+#view-toggle button.active svg{stroke-width:2.4}
+#view-toggle button:hover{color:#111}
+.idx-row.reread{grid-template-columns:1fr auto}@media(max-width:560px){.idx-row.reread{grid-template-columns:1fr}}</style>
 <script type="application/ld+json" id="seo-data">{"@context": "https://schema.org", "@type": "Article", "headline": "Recompensa", "description": "En la India colonial, el gobierno británico ofreció una recompensa por cada cobra muerta.", "datePublished": "2026-06-04", "author": {"@type": "Person", "@id": "https://trasiego.net/about/#autor", "name": "Florentino Alonso", "url": "https://trasiego.net/about/"}, "mainEntityOfPage": "https://trasiego.net/pieza/recompensa/", "isPartOf": {"@id": "https://trasiego.net/#website"}, "inLanguage": "es"}</script>
 </head>
 <body>
@@ -527,11 +562,11 @@
     </div>
     <div class="tagline">cuaderno · Florentino Alonso</div>
     <nav class="tabs">
-      <a href="/" data-nav="index">Índice</a>
+      <a href="/" data-nav="index">Índice</a><a href="/seleccion/" data-nav="sel">Selección</a>
       <a href="/hilos/" data-nav="hilos">Hilos</a>
-      <a href="/about/" data-nav="about" class="compound-tab"><span>Acerca</span><span>de</span></a>
       <a href="/biblio/" data-nav="biblio">Biblioteca</a>
       <a href="/otros-textos/" data-nav="otros" class="compound-tab"><span>Otros</span><span>textos</span></a>
+      <a href="/about/" data-nav="about" class="compound-tab"><span>Acerca</span><span>de</span></a>
       <div class="search-wrap"><button id="music-toggle" class="music-toggle" type="button" aria-label="Reproducir música" title="Reproducir música">♫</button><input id="search" type="text" placeholder="buscar…"></div>
     </nav>
   </header>
@@ -540,27 +575,26 @@
     <section id="search-results" class="search-results"></section>
 
     <section id="view-index" class="view">
-      <div id="hero" class="hero"></div>
-      <div class="idx-heading-row">
-        <div></div>
-        <div class="view-toggle" id="view-toggle">
-          <button type="button" data-view="list" class="active">Lista</button>
-          <button type="button" data-view="grid">Cuadrícula</button>
-        </div>
-      </div>
-      <div id="idx-list"></div>
-      <div id="idx-grid" class="idx-grid" style="display:none;"></div>
-      <div id="no-results" class="no-results" style="display:none;">Sin resultados.</div>
-      <div class="all-pieces-link"><a href="/todos/">Ver todos los Trasiegos →</a></div>
-      <aside class="cuaderno-extra" aria-label="También en el cuaderno">
-        <div class="cuaderno-extra-label">TAMBIÉN EN EL CUADERNO</div>
-        <h2 class="cuaderno-extra-title"><a href="/otros-textos/dos-bovedas/">Dos bóvedas</a></h2>
-        <div class="cuaderno-extra-meta">Premios Princesa de Asturias · Artículo · 24 oct 2026</div>
-      </aside>
-    </section>
+<div class="hero" id="hero"></div>
+<div class="idx-heading-row">
+<div class="view-toggle" id="view-toggle">
+<button aria-label="Lista" aria-pressed="true" class="active" data-view="list" title="Lista" type="button"><svg aria-hidden="true" fill="none" height="21" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="21"><path d="M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12"></path></svg></button>
+<button aria-label="Cuadrícula" aria-pressed="false" data-view="grid" title="Cuadrícula" type="button"><svg aria-hidden="true" fill="none" height="21" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="21"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"></path></svg></button>
+</div>
+</div>
+<div id="idx-list"></div>
+<div class="idx-grid" id="idx-grid" style="display:none;"></div>
+<div class="no-results" id="no-results" style="display:none;">Sin resultados.</div>
+<div class="all-pieces-link"><a href="/todos/">Ver todos los Trasiegos →</a></div>
+<div id="reread-block"></div><aside aria-label="También en el cuaderno" class="cuaderno-extra">
+<div class="cuaderno-extra-label">TAMBIÉN EN EL CUADERNO</div>
+<h2 class="cuaderno-extra-title"><a href="/otros-textos/dos-bovedas/">Dos bóvedas</a></h2>
+<div class="cuaderno-extra-meta">Premios Princesa de Asturias · Artículo · 24 oct 2026</div>
+</aside>
+</section>
 
     <section id="view-all" class="view">
-      <div class="catalog-heading"><h1>Todos los Trasiegos</h1><p id="all-count"></p></div>
+      <div class="catalog-heading"><h1 id="catalog-title"></h1><p id="all-count"></p></div>
       <div id="all-list"></div>
     </section>
 
@@ -581,7 +615,7 @@
       <span>04 jun 2026</span>
     </div>
     <article class="body"><p>En la India colonial, el gobierno británico ofreció una recompensa por cada cobra muerta. Querían reducir la población de serpientes. La medida parecía sensata. Al principio, también los resultados: miles de cobras entregadas, miles de recompensas pagadas.</p><p>Hasta que alguien empezó a criar cobras. El incentivo había creado un negocio. Cuando el gobierno lo descubrió y canceló el programa, los criadores soltaron los animales. Había más cobras que al principio.</p><p>El problema no era la corrupción ni la mala fe. Nadie mintió: cada cual respondió con precisión al incentivo. Y el incentivo pagaba por cobras muertas, no por calles sin cobras.</p><p>Lo llamaron efecto cobra. La anécdota tal vez sea apócrifa, pero el patrón no: se repite cada vez que una política confunde respuesta con resultado.</p></article>
-    
+    <aside class="otra"><div class="et">También en el cuaderno</div><a href="/pieza/2026-09-01-goodhart/">Goodhart</a><a href="/pieza/eficacia/">Eficacia</a><a href="/pieza/2026-11-02-sospecha/">Sospecha</a></aside>
     <div class="prevnext">
       <a href="/pieza/maginot/" class="prev">← anterior<span class="pn-title">Maginot</span></a>
       <a href="/pieza/salami/" class="next">siguiente →<span class="pn-title">Salami</span></a>
@@ -597,6 +631,7 @@
       <p>TRASIEGO es una serie de textos breves que parte de hechos, comportamientos o escenas reconocibles para intentar descubrir algo que estaba ahí, pero en lo que quizá no habíamos reparado.</p>
       <p>No pretende dar lecciones ni cerrar debates. Busca desplazar ligeramente la mirada: relacionar cosas que parecían separadas, cuestionar alguna certeza o encontrar una idea general en una experiencia cotidiana.</p>
       <p>Cada texto tiene un título de una sola palabra y procura decir lo suficiente para que sea el lector quien complete lo que falta.</p>
+      <p>A ese ir y venir de unas cosas a otras debe su nombre este cuaderno.</p>
       <div class="author-block">
         <div class="author-photo" id="author-photo"><img src="/seo-assets/autor.jpg" alt="Florentino Alonso"></div>
         <div class="author-text">
@@ -608,158 +643,161 @@
 
     <section id="view-biblio" class="view about">
       <p>Autores y lecturas que acompañan TRASIEGO.</p>
-      <div class="biblio-list">
-        <div class="biblio-author">
+      <div class="guia">Los enlaces llevan a textos del cuaderno. Algunos citan la obra. Otros comparten con ella una pregunta.</div>
+      <div class="biblio-list"><div class="biblio-author">
           <div class="an">Jennifer Ackerman</div>
-          <ul><li>The Genius of Birds</li></ul>
+          <ul><li><span class="obra">The Genius of Birds</span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Amir D. Aczel</div>
-          <ul><li>Entrelazamiento</li></ul>
+          <ul><li><span class="obra">Entrelazamiento</span><span class="lecturas"><a href="/pieza/observador/">Observador</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Janine M. Benyus</div>
-          <ul><li>The Secret Language of Animals</li></ul>
+          <ul><li><span class="obra">The Secret Language of Animals</span><span class="lecturas"><a href="/pieza/mimetismo/">Mimetismo</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Michel-Yves Bolloré y Olivier Bonnassies</div>
-          <ul><li>Dios, la ciencia, las pruebas</li></ul>
+          <ul><li><span class="obra">Dios, la ciencia, las pruebas</span><span class="lecturas"><a href="/pieza/2026-11-24-pendientes/">Pendientes</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">José Enrique Campillo</div>
-          <ul><li>La consciencia humana</li><li>La hipótesis de los dos cerebros</li></ul>
+          <ul><li><span class="obra">La consciencia humana</span><span class="lecturas"><a href="/pieza/consciencia/">Consciencia</a> · <a href="/pieza/2026-11-17-apoderado/">Apoderado</a></span></li><li><span class="obra">La hipótesis de los dos cerebros</span><span class="lecturas"><a href="/pieza/2026-11-17-apoderado/">Apoderado</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Sean Carroll</div>
-          <ul><li>The Big Picture</li></ul>
+          <ul><li><span class="obra">The Big Picture</span><span class="lecturas"><a href="/pieza/termodinamica/">Termodinámica</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">David J. Chalmers</div>
-          <ul><li>The Conscious Mind</li></ul>
+          <ul><li><span class="obra">The Conscious Mind</span><span class="lecturas"><a href="/pieza/consciencia/">Consciencia</a> · <a href="/pieza/2026-11-24-pendientes/">Pendientes</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">G. K. Chesterton</div>
-          <ul><li>El hombre que sabía demasiado</li></ul>
+          <ul><li><span class="obra">El hombre que sabía demasiado</span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Francis S. Collins</div>
-          <ul><li>The Language of God: A Scientist Presents Evidence for Belief</li></ul>
+          <ul><li><span class="obra">The Language of God: A Scientist Presents Evidence for Belief</span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Paul Davies</div>
-          <ul><li>The Demon in the Machine</li><li>The Mind of God</li><li>Other Worlds</li><li>Un silencio inquietante</li></ul>
+          <ul><li><span class="obra">The Demon in the Machine</span><span class="lecturas"><a href="/pieza/adn/">ADN</a> · <a href="/pieza/termodinamica/">Termodinámica</a></span></li><li><span class="obra">The Mind of God</span><span class="lecturas"><a href="/pieza/2026-11-24-pendientes/">Pendientes</a></span></li><li><span class="obra">Other Worlds</span><span class="lecturas"><a href="/pieza/sonemos/">Soñemos</a></span></li><li><span class="obra">Un silencio inquietante</span><span class="lecturas"><a href="/pieza/filtro/">Filtro</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Richard Dawkins</div>
-          <ul><li>El espejismo de Dios</li><li>El gen egoísta</li></ul>
+          <ul><li><span class="obra">El espejismo de Dios</span></li><li><span class="obra">El gen egoísta</span><span class="lecturas"><a href="/pieza/adn/">ADN</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Terrence W. Deacon</div>
-          <ul><li>Incomplete Nature: How Mind Emerged from Matter</li></ul>
+          <ul><li><span class="obra">Incomplete Nature: How Mind Emerged from Matter</span><span class="lecturas"><a href="/pieza/consciencia/">Consciencia</a> · <a href="/pieza/termodinamica/">Termodinámica</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Daniel C. Dennett</div>
-          <ul><li>From Bacteria to Bach and Back</li><li>Intuition Pumps and Other Tools for Thinking</li></ul>
+          <ul><li><span class="obra">From Bacteria to Bach and Back</span><span class="lecturas"><a href="/pieza/huespedes/">Huéspedes</a> · <a href="/pieza/consciencia/">Consciencia</a></span></li><li><span class="obra">Intuition Pumps and Other Tools for Thinking</span><span class="lecturas"><a href="/pieza/jastrow/">Jastrow</a> · <a href="/pieza/dudar/">Dudar</a></span></li></ul>
         </div>
-        <div class="biblio-author">
+        <div class="biblio-author"><div class="an">David Eagleman</div><ul><li><span class="obra">Incógnito. Las vidas secretas del cerebro</span><span class="lecturas"><a href="/pieza/2026-11-17-apoderado/">Apoderado</a></span></li></ul></div>
+<div class="biblio-author">
           <div class="an">Christophe Galfard</div>
-          <ul><li>The Universe in Your Hand</li></ul>
+          <ul><li><span class="obra">The Universe in Your Hand</span><span class="lecturas"><a href="/pieza/2026-11-24-pendientes/">Pendientes</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Brian Greene</div>
-          <ul><li>El universo elegante</li><li>La realidad oculta</li><li>The Fabric of the Cosmos</li><li>Until the End of Time</li></ul>
+          <ul><li><span class="obra">El universo elegante</span></li><li><span class="obra">La realidad oculta</span><span class="lecturas"><a href="/pieza/sonemos/">Soñemos</a></span></li><li><span class="obra">The Fabric of the Cosmos</span><span class="lecturas"><a href="/pieza/observador/">Observador</a></span></li><li><span class="obra">Until the End of Time</span><span class="lecturas"><a href="/pieza/termodinamica/">Termodinámica</a> · <a href="/pieza/aplazamiento/">Aplazamiento</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Stephen Hawking</div>
-          <ul><li>Historia del tiempo</li></ul>
+          <ul><li><span class="obra">Historia del tiempo</span><span class="lecturas"><a href="/pieza/2026-11-24-pendientes/">Pendientes</a></span></li></ul>
         </div>
-        <div class="biblio-author">
+        <div class="biblio-author"><div class="an">Joseph Heller</div><ul><li><span class="obra">Catch-22</span><span class="lecturas"><a href="/pieza/2026-09-10-trampa/">Trampa</a></span></li></ul></div>
+<div class="biblio-author"><div class="an">Ernest Hemingway</div><ul><li><span class="obra">Adiós a las armas</span><span class="lecturas"><a href="/pieza/2026-11-02-sospecha/">Sospecha</a></span></li></ul></div>
+<div class="biblio-author">
           <div class="an">Sabine Hossenfelder</div>
-          <ul><li>Existential Physics</li></ul>
+          <ul><li><span class="obra">Existential Physics</span><span class="lecturas"><a href="/pieza/2026-11-24-pendientes/">Pendientes</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Walter Isaacson</div>
-          <ul><li>El código de la vida</li></ul>
+          <ul><li><span class="obra">El código de la vida</span><span class="lecturas"><a href="/pieza/adn/">ADN</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Carl Gustav Jung</div>
-          <ul><li>Recuerdos, sueños, pensamientos</li></ul>
+          <ul><li><span class="obra">Recuerdos, sueños, pensamientos</span><span class="lecturas"><a href="/pieza/nostalgia/">Nostalgia</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Michio Kaku</div>
-          <ul><li>The God Equation</li><li>Universos paralelos</li></ul>
+          <ul><li><span class="obra">The God Equation</span><span class="lecturas"><a href="/pieza/2026-11-24-pendientes/">Pendientes</a></span></li><li><span class="obra">Universos paralelos</span><span class="lecturas"><a href="/pieza/sonemos/">Soñemos</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Frédéric Lenoir</div>
-          <ul><li>La odisea de lo sagrado</li></ul>
+          <ul><li><span class="obra">La odisea de lo sagrado</span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">C. S. Lewis</div>
-          <ul><li>Mere Christianity</li></ul>
+          <ul><li><span class="obra">Mere Christianity</span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Mario Livio y Jack Szostak</div>
-          <ul><li>Is Earth Exceptional? The Quest for Cosmic Life</li></ul>
+          <ul><li><span class="obra">Is Earth Exceptional? The Quest for Cosmic Life</span><span class="lecturas"><a href="/pieza/filtro/">Filtro</a> · <a href="/pieza/2026-11-24-pendientes/">Pendientes</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Maurice Maeterlinck</div>
-          <ul><li>La inteligencia de las flores</li></ul>
+          <ul><li><span class="obra">La inteligencia de las flores</span><span class="lecturas"><a href="/pieza/2026-10-06-secuoyas/">Secuoyas</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Julián Marías</div>
-          <ul><li>Historia de la filosofía</li></ul>
+          <ul><li><span class="obra">Historia de la filosofía</span><span class="lecturas"><a href="/pieza/indiferentes/">Indiferentes</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Sebastian Mallaby</div>
-          <ul><li>The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence</li></ul>
+          <ul><li><span class="obra">The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence</span><span class="lecturas"><a href="/pieza/2026-10-27-momento/">Revoluciones</a> · <a href="/pieza/umbral/">Umbral</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Michel de Montaigne</div>
-          <ul><li>Los ensayos</li></ul>
+          <ul><li><span class="obra">Los ensayos</span><span class="lecturas"><a href="/pieza/dudar/">Dudar</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Indro Montanelli</div>
-          <ul><li>Historia de los griegos</li><li>Historia de Roma</li></ul>
+          <ul><li><span class="obra">Historia de los griegos</span></li><li><span class="obra">Historia de Roma</span><span class="lecturas"><a href="/pieza/unidad/">Unidad</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Steven Pinker</div>
-          <ul><li>The Language Instinct: How the Mind Creates Language</li></ul>
+          <ul><li><span class="obra">The Language Instinct: How the Mind Creates Language</span><span class="lecturas"><a href="/pieza/comunicar/">Comunicar</a> · <a href="/pieza/2026-10-22-infinitivos/">Infinitivos</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Dean Radin</div>
-          <ul><li>The Conscious Universe: The Scientific Truth of Psychic Phenomena</li></ul>
+          <ul><li><span class="obra">The Conscious Universe: The Scientific Truth of Psychic Phenomena</span><span class="lecturas"><a href="/pieza/consciencia/">Consciencia</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Carlo Rovelli</div>
-          <ul><li>¿Y si el tiempo no existiera?</li></ul>
+          <ul><li><span class="obra">¿Y si el tiempo no existiera?</span><span class="lecturas"><a href="/pieza/2026-11-24-pendientes/">Pendientes</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Bertrand Russell</div>
-          <ul><li>Historia de la filosofía occidental</li></ul>
+          <ul><li><span class="obra">Historia de la filosofía occidental</span><span class="lecturas"><a href="/pieza/indiferentes/">Indiferentes</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Carl Safina</div>
-          <ul><li>Beyond Words: What Animals Think and Feel</li></ul>
+          <ul><li><span class="obra">Beyond Words: What Animals Think and Feel</span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Carl Sagan</div>
-          <ul><li>Miles de millones</li></ul>
+          <ul><li><span class="obra">Miles de millones</span><span class="lecturas"><a href="/pieza/filtro/">Filtro</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Baruch Spinoza</div>
-          <ul><li>Ética</li></ul>
+          <ul><li><span class="obra">Ética</span><span class="lecturas"><a href="/pieza/voluntad/">Voluntad</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Ben Stanger</div>
-          <ul><li>From One Cell</li></ul>
+          <ul><li><span class="obra">From One Cell</span><span class="lecturas"><a href="/pieza/senescencia/">Senescencia</a> · <a href="/pieza/cifras/">Cifras</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">George Steiner</div>
-          <ul><li>Diez (posibles) razones para la tristeza del pensamiento</li><li>Lecciones de los maestros</li></ul>
+          <ul><li><span class="obra">Diez (posibles) razones para la tristeza del pensamiento</span><span class="lecturas"><a href="/pieza/cesion/">Cesión</a></span></li><li><span class="obra">Lecciones de los maestros</span><span class="lecturas"><a href="/pieza/2026-09-07-saber/">Saber</a> · <a href="/pieza/2026-09-22-relevo/">Relevo</a></span></li></ul>
         </div>
         <div class="biblio-author">
           <div class="an">Jean-Pierre Vernant</div>
-          <ul><li>El universo, los dioses, los hombres</li></ul>
+          <ul><li><span class="obra">El universo, los dioses, los hombres</span><span class="lecturas"><a href="/pieza/2026-09-30-ficcion/">Ficción</a></span></li></ul>
         </div>
       </div>
     </section>
@@ -892,43 +930,43 @@ const hilos = [
     id: "ia",
     name: "IA",
     desc: "La inteligencia artificial y lo que su desarrollo nos obliga a reconsiderar sobre nosotros mismos.",
-    slugs: ["2026-10-27-momento", "adn", "captcha", "2026-11-02-sospecha", "cesion", "umbral", "2026-12-01-riemann", "filtro", "precuela"]
+    slugs: ["2026-10-27-momento", "2026-12-11-precuela", "filtro", "captcha", "2026-11-02-sospecha", "cesion", "umbral", "2026-12-01-riemann", "adn"]
   },
   {
     id: "mirar",
     name: "MIRAR",
     desc: "Entre lo que existe y lo que conseguimos ver.",
-    slugs: ["atencion","2026-09-25-cortina","percepcion","2026-09-30-ficcion","jastrow","observador","nostalgia","detalles","descarte","palimpsesto","formula","saldo"]
+    slugs: ["jastrow", "percepcion", "observador", "atencion", "formula", "2026-09-25-cortina", "detalles", "descarte", "nostalgia", "palimpsesto", "2026-09-30-ficcion", "2026-09-03-asombro", "saldo"]
   },
   {
     id: "pensar",
     name: "PENSAR",
     desc: "Cómo construimos una certeza y cómo aprendemos a desconfiar de ella.",
-    slugs: ["dudar","borde","bayes","navaja","consigna","salami","fuente","cesion","2026-09-01-goodhart","2026-09-10-trampa","maginot","2026-09-07-saber","2026-11-17-apoderado","2026-12-01-riemann","captcha","2026-11-02-sospecha","braquistocrona"]
+    slugs: ["trasiego", "2026-10-20-lindes", "borde", "2026-09-07-saber", "2026-11-17-apoderado", "cesion", "dudar", "navaja", "bayes", "semmelweis", "fuente", "salami", "consigna", "2026-09-01-goodhart", "recompensa", "braquistocrona", "maginot", "2026-09-10-trampa", "2026-10-22-infinitivos"]
   },
   {
     id: "vivir",
     name: "SER",
     desc: "Quiénes somos, qué hacemos con el tiempo y lo que la vida va haciendo con nosotros.",
-    slugs: ["momentos","verano","azar","aplazamiento","giro","senescencia","perder","saldo","eficacia","fracasar","repuesto","septiembre","2026-09-22-relevo","voluntad","indiferentes","2026-10-22-infinitivos"]
+    slugs: ["verano","2026-12-22-veces", "septiembre", "2026-12-06-jubilo", "momentos", "2026-09-22-relevo", "giro", "repuesto", "nostalgia", "azar", "aplazamiento", "eficacia", "voluntad", "indiferentes", "fracasar", "2026-10-22-infinitivos", "perder", "saldo", "senescencia"]
   },
   {
     id: "convivir",
     name: "CONVIVIR",
     desc: "Lo que cambia cuando dejamos de estar solos.",
-    slugs: ["mimetismo","2026-10-13-memetica","abilene","espectador","sectarismo","antipodas","unidad","futbol","comunicar","2026","semmelweis","2026-10-06-secuoyas","2026-10-09-blackstone"]
+    slugs: ["2026-10-06-secuoyas", "unidad", "antipodas", "sectarismo", "2026-10-13-memetica", "comunicar", "2026-10-09-blackstone", "abilene", "espectador", "mimetismo", "semmelweis", "futbol", "2026-09-22-relevo", "2026"]
   },
   {
     id: "poder",
     name: "PODER",
     desc: "Los límites que ponemos al poder y los mecanismos con los que el poder intenta sortearlos.",
-    slugs: ["limite","2026-11-09-contencion","derecho","instituciones","ejemplaridad","relato","potemkin","overton","amenaza","riesgo","recompensa","umbral"]
+    slugs: ["2026-11-09-contencion", "ejemplaridad", "instituciones", "limite", "derecho", "2026-10-09-blackstone", "riesgo", "recompensa", "potemkin", "2026-09-25-cortina", "relato", "overton", "amenaza", "umbral"]
   },
   {
     id: "asombro",
     name: "ASOMBRO",
     desc: "Lo extraordinario que permanece escondido dentro de lo que damos por normal.",
-    slugs: ["termodinamica","exaptacion","adn","huespedes","cifras","consciencia","2026-11-24-pendientes","sonemos","filtro","permanecer","amanece","2026-09-03-asombro","2026-10-20-lindes","2026-10-27-momento","gratis"]
+    slugs: ["2026-09-03-asombro", "amanece", "gratis", "cifras", "huespedes", "adn", "termodinamica", "senescencia", "exaptacion", "2026-10-20-lindes", "consciencia", "sonemos", "permanecer", "filtro", "2026-11-24-pendientes"]
   }
 ];
 function piecesForHilo(hilo){
@@ -1035,7 +1073,7 @@ function buildSearchIndex(){
 
   document.querySelectorAll("#view-biblio .biblio-author").forEach(block => {
     const author = block.querySelector(".an")?.textContent.trim() || "";
-    const books = Array.from(block.querySelectorAll("li")).map(li => li.textContent.trim());
+    const books = Array.from(block.querySelectorAll(".obra")).map(li => li.textContent.trim());
     items.push({
       type: "Biblioteca",
       title: author,
@@ -1115,10 +1153,28 @@ function makeIndexRow(p, i){
   return row;
 }
 
-function renderAll(){
+const pick="Cortina Relevo Saber Jastrow Blackstone Sospecha Verano Contención Secuoyas Pendientes".split(" ").map(t=>pieces.find(p=>p.title.trim()===t)).filter(Boolean);
+const suggestions={"2026-12-22-veces":["2026-09-22-relevo","descarte","aplazamiento"],"2026":["momentos","2026-10-06-secuoyas","espectador"],"trasiego":["2026-10-20-lindes","comunicar","descarte"],"sonemos":["repuesto","consciencia","2026-12-11-precuela"],"comunicar":["2026-11-02-sospecha","consigna","trasiego"],"derecho":["2026-10-09-blackstone","instituciones","2026-11-09-contencion"],"termodinamica":["cifras","senescencia","amanece"],"permanecer":["consciencia","2026-11-24-pendientes","sonemos"],"instituciones":["2026-11-09-contencion","limite","derecho"],"unidad":["2026-10-06-secuoyas","antipodas","futbol"],"amanece":["termodinamica","momentos","gratis"],"ejemplaridad":["2026-11-09-contencion","riesgo","instituciones"],"relato":["potemkin","2026-09-25-cortina","salami"],"adn":["cifras","huespedes","2026-10-27-momento"],"antipodas":["sectarismo","unidad","abilene"],"consciencia":["2026-11-17-apoderado","observador","permanecer"],"huespedes":["2026-10-06-secuoyas","adn","cifras"],"momentos":["verano","2026","gratis"],"fracasar":["2026-10-22-infinitivos","voluntad","perder"],"giro":["2026-09-22-relevo","2026-10-22-infinitivos","aplazamiento"],"azar":["aplazamiento","voluntad","saldo"],"dudar":["jastrow","bayes","navaja"],"riesgo":["borde","ejemplaridad","2026-09-07-saber"],"voluntad":["indiferentes","azar","fracasar"],"formula":["2026-09-25-cortina","atencion","fuente"],"potemkin":["relato","2026-09-25-cortina","maginot"],"observador":["consciencia","percepcion","espectador"],"umbral":["cesion","2026-12-01-riemann","2026-11-17-apoderado"],"abilene":["espectador","mimetismo","antipodas"],"filtro":["2026-12-11-precuela","2026-11-24-pendientes","2026-10-27-momento"],"percepcion":["jastrow","observador","cifras"],"palimpsesto":["nostalgia","descarte","senescencia"],"indiferentes":["voluntad","2026-10-22-infinitivos","saldo"],"captcha":["2026-11-02-sospecha","umbral","jastrow"],"overton":["consigna","relato","2026-10-13-memetica"],"nostalgia":["descarte","palimpsesto","repuesto"],"navaja":["borde","dudar","2026-09-01-goodhart"],"semmelweis":["bayes","sectarismo","mimetismo"],"gratis":["momentos","saldo","2026-12-06-jubilo"],"sectarismo":["antipodas","semmelweis","amenaza"],"mimetismo":["abilene","espectador","2026-11-02-sospecha"],"aplazamiento":["azar","eficacia","verano"],"exaptacion":["2026-10-20-lindes","2026-10-27-momento","senescencia"],"perder":["saldo","giro","indiferentes"],"cesion":["umbral","2026-09-07-saber","fuente"],"jastrow":["percepcion","atencion","2026-11-17-apoderado"],"detalles":["maginot","2026-09-07-saber","eficacia"],"braquistocrona":["eficacia","2026-09-01-goodhart","2026-10-20-lindes"],"consigna":["2026-09-01-goodhart","2026-10-13-memetica","comunicar"],"senescencia":["maginot","exaptacion","termodinamica"],"limite":["2026-11-09-contencion","instituciones","abilene"],"amenaza":["sectarismo","relato","ejemplaridad"],"bayes":["semmelweis","dudar","2026-09-10-trampa"],"borde":["riesgo","2026-10-20-lindes","2026-09-07-saber"],"salami":["2026-09-25-cortina","fuente","relato"],"recompensa":["2026-09-01-goodhart","eficacia","2026-11-02-sospecha"],"maginot":["senescencia","detalles","2026-10-27-momento"],"saldo":["gratis","perder","nostalgia"],"espectador":["abilene","2026-10-06-secuoyas","observador"],"eficacia":["braquistocrona","recompensa","aplazamiento"],"atencion":["2026-09-25-cortina","jastrow","formula"],"futbol":["momentos","2026-09-25-cortina","unidad"],"cifras":["huespedes","termodinamica","2026-11-24-pendientes"],"fuente":["salami","2026-10-13-memetica","dudar"],"descarte":["nostalgia","2026-09-03-asombro","palimpsesto"],"verano":["septiembre","2026-12-06-jubilo","momentos"],"repuesto":["2026-09-30-ficcion","sonemos","nostalgia"],"septiembre":["verano","2026-12-06-jubilo","descarte"],"2026-09-01-goodhart":["recompensa","consigna","2026-10-22-infinitivos"],"2026-09-07-saber":["2026-11-17-apoderado","2026-09-22-relevo","cesion"],"2026-09-10-trampa":["2026-10-09-blackstone","bayes","salami"],"2026-09-03-asombro":["descarte","2026-09-30-ficcion","amanece"],"2026-09-22-relevo":["2026-09-07-saber","giro","2026-12-06-jubilo"],"2026-09-25-cortina":["atencion","potemkin","futbol"],"2026-09-30-ficcion":["repuesto","2026-09-03-asombro","2026-12-11-precuela"],"2026-10-06-secuoyas":["unidad","espectador","huespedes"],"2026-10-09-blackstone":["2026-11-09-contencion","2026-09-10-trampa","derecho"],"2026-10-13-memetica":["consigna","fuente","overton"],"2026-10-20-lindes":["trasiego","exaptacion","borde"],"2026-10-22-infinitivos":["giro","indiferentes","2026-09-01-goodhart"],"2026-10-27-momento":["exaptacion","2026-12-11-precuela","maginot"],"2026-11-02-sospecha":["captcha","comunicar","mimetismo"],"2026-11-09-contencion":["2026-10-09-blackstone","instituciones","limite"],"2026-11-17-apoderado":["2026-09-07-saber","umbral","consciencia"],"2026-11-24-pendientes":["filtro","consciencia","permanecer"],"2026-12-01-riemann":["umbral","2026-11-17-apoderado","2026-11-24-pendientes"],"2026-12-06-jubilo":["septiembre","verano","eficacia"],"2026-12-11-precuela":["2026-10-27-momento","filtro","2026-09-30-ficcion"]};
+function related(p){
+ const pool=(suggestions[p.slug]||[]).map(slug=>pieces.find(x=>x.slug===slug)).filter(Boolean);
+ const hs=hilos.filter(h=>piecesForHilo(h).includes(p));
+ for(const x of [...hs.flatMap(piecesForHilo),...pieces]) if(x!==p&&!pool.includes(x)&&pool.length<3) pool.push(x);
+ return '<aside class="otra"><div class="et">También en el cuaderno</div>'+pool.map(x=>'<a href="/pieza/'+x.slug+'/">'+x.title+'</a>').join('')+'</aside>';
+}
+function renderReread(term){
+ const block=document.getElementById('reread-block');
+ const old=pieces.slice(13); block.innerHTML=''; block.style.display=term?'none':'';
+ if(!old.length||term)return;
+ const w=old[Math.floor((Date.now()-345600000)/604800000)%old.length];
+ const row=makeIndexRow(w,0); row.className+=' reread'; row.innerHTML=row.innerHTML.replace(/<div class="n mono">.*?<\/div>/,'');
+ block.innerHTML='<div class="et" style="margin-top:42px">Para releer</div>'; block.appendChild(row);
+}
+
+function renderAll(selection=false){
   const list = document.getElementById("all-list");
-  list.replaceChildren(...pieces.map(makeIndexRow));
-  document.getElementById("all-count").textContent = pieces.length + " textos publicados";
+  list.replaceChildren(...(selection?pick:pieces).map(makeIndexRow));
+  document.getElementById("all-count").textContent = selection?"Diez textos para empezar":pieces.length + " textos publicados";
+  document.getElementById("catalog-title").textContent=selection?"Selección":"Todos los Trasiegos";
 }
 renderAll();
 
@@ -1132,11 +1188,12 @@ function renderIndex(filterTerm){
     if(!term) return p !== pieces[0];
     return p.title.toLowerCase().includes(term) ||
            p.body.join(" ").toLowerCase().includes(term);
-  }).slice(0, term ? undefined : 29);
+  }).slice(0, term ? undefined : 12);
   noResults.style.display = filtered.length ? "none" : "block";
   filtered.forEach((p, i) => idxList.appendChild(makeIndexRow(p, i)));
   document.querySelector(".all-pieces-link").style.display = term ? "none" : "";
   document.querySelector(".cuaderno-extra").style.display = term ? "none" : "";
+  renderReread(term);
   renderGrid(filtered);
 }
 
@@ -1160,7 +1217,7 @@ document.getElementById("view-toggle").addEventListener("click", (e) => {
   const btn = e.target.closest("button[data-view]");
   if(!btn) return;
   currentView = btn.dataset.view;
-  document.querySelectorAll("#view-toggle button").forEach(b => b.classList.toggle("active", b===btn));
+  document.querySelectorAll("#view-toggle button").forEach(b => {b.classList.toggle("active", b===btn);b.setAttribute("aria-pressed",String(b===btn))});
   idxList.style.display = currentView === "list" ? "" : "none";
   idxGrid.style.display = currentView === "grid" ? "grid" : "none";
 });
@@ -1201,7 +1258,7 @@ function renderEssay(slug){
       <span>${fechaBreve(p.dateLabel)}</span>
     </div>
     <article class="body">${bodyHtml}</article>
-    ${imageHtml}
+    ${imageHtml}${related(p)}
     <div class="prevnext">
       <a href="${prev ? '/pieza/'+prev.slug+'/' : '/'}" class="prev">${prev ? '← anterior' : ''}${prev ? `<span class="pn-title">${prev.title}</span>` : ''}</a>
       <a href="${next ? '/pieza/'+next.slug+'/' : '/'}" class="next">${next ? 'siguiente →' : ''}${next ? `<span class="pn-title">${next.title}</span>` : ''}</a>
@@ -1285,7 +1342,10 @@ function route(){
       const p = pieces.find(x => x.slug === slug);
       if(p) setMeta(`${p.title}${p.seoTopic ? " — " + p.seoTopic : ""} — TRASIEGO`, p.teaser);
     }
+  } else if(path === "/seleccion"){
+    renderAll(true); show("all", "sel"); setMeta("Selección — TRASIEGO", "Diez textos para empezar.");
   } else if(path === "/todos"){
+    renderAll();
     show("all", "index");
     setMeta("Todos los Trasiegos — TRASIEGO", "Índice completo de Trasiegos publicados.");
   } else if(path === "/otros-textos/dos-bovedas"){
