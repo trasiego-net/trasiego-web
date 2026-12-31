@@ -454,9 +454,10 @@
   .other-entry p{color:var(--ink-mid);font-size:var(--t-subtitulo);line-height:1.55;margin-bottom:12px;}
   .other-read{color:var(--accent);font-weight:600;font-size:var(--t-meta);}
   .other-read:hover,.other-entry h2 a:hover{text-decoration:underline;}
-  .cuaderno-extra{margin-top:36px;padding:28px 24px 24px;border-top:1px solid var(--rule);background:var(--card);font-family:'Space Grotesk',sans-serif;}
-  .cuaderno-extra-label{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:var(--t-meta);font-weight:400;color:var(--faded);letter-spacing:0;margin-bottom:16px;}
-  .cuaderno-extra-title{font-family:'Space Grotesk',sans-serif;font-size:var(--t-titulo-secundario);font-weight:600;margin:0 0 12px;}
+  .cuaderno-extra{margin-top:36px;padding:28px 24px 24px;border-top:1px solid var(--rule);background:#D8E6EA;font-family:'Space Grotesk',sans-serif;}
+  .cuaderno-extra-label{margin-bottom:16px;}
+  .cuaderno-extra-label a{color:inherit;text-decoration:none}.cuaderno-extra-label a:hover{text-decoration:underline}
+  .cuaderno-extra-title{font-family:'Space Grotesk',sans-serif;font-size:var(--t-titulo);font-weight:600;margin:0 0 12px;}
   .cuaderno-extra-meta{font-family:'Newsreader',Georgia,serif;font-size:var(--t-subtitulo);font-weight:400;letter-spacing:normal;line-height:1.55;color:var(--ink-mid);margin-bottom:16px;}
   .cuaderno-extra-title a{font-family:inherit;font-size:inherit;color:inherit;font-weight:inherit;text-decoration:none;}
   .cuaderno-extra-title a:hover{text-decoration:underline;}
@@ -587,7 +588,7 @@ header.site .tagline{font-size:clamp(1rem,4.6vw,1.25rem);color:#205768}
 <div class="no-results" id="no-results" style="display:none;">Sin resultados.</div>
 <div class="all-pieces-link"><a href="/todos/">Ver todos los Trasiegos →</a></div>
 <div id="reread-block"></div><aside aria-label="También en el cuaderno" class="cuaderno-extra">
-<div class="cuaderno-extra-label">TAMBIÉN EN EL CUADERNO</div>
+<div class="cuaderno-extra-label et">TAMBIÉN EN EL CUADERNO | <a href="/otros-textos/">OTROS TEXTOS</a></div>
 <h2 class="cuaderno-extra-title"><a href="/otros-textos/dos-bovedas/">Dos bóvedas</a></h2>
 <div class="cuaderno-extra-meta">Premios Princesa de Asturias · Artículo · 24 oct 2026</div>
 </aside>
@@ -601,6 +602,7 @@ header.site .tagline{font-size:clamp(1rem,4.6vw,1.25rem);color:#205768}
     <section id="view-otros" class="view">
       <div class="catalog-heading"><p class="otros-intro">Artículos y escritos que no forman parte de la serie TRASIEGO.</p></div>
       <div class="other-entry"><h2><a href="/otros-textos/dos-bovedas/">Dos bóvedas</a></h2><p>Premios Princesa de Asturias · Artículo · 24 oct 2026</p></div>
+      <div class="other-entry"><h2><a href="/otros-textos/la-fugacidad-de-lo-admirable/">La fugacidad de lo admirable</a></h2><p>Premios Princesa de Asturias · Artículo · 27 oct 2025</p></div>
     </section>
 
     <section id="view-other-article" class="view active">
@@ -1274,6 +1276,10 @@ function renderOtherArticle(){
     </div>
   `;
 }
+const fugacidadParagraphs = ["Cada otoño, cuando los Premios Princesa de Asturias iluminan Oviedo, España siente por unas horas lo que podría ser: un país que cree en la inteligencia, en la cultura y en la bondad. Esa ceremonia —tan sobria como universal— es un oasis en medio de una conversación pública deteriorada, donde la razón, cada día, se sustituye por el eslogan y la excelencia apenas encuentra espacio entre la consigna y la banalidad.", "Los premios nacieron con la vocación de distinguir lo mejor del ser humano: el conocimiento, la ciencia, la creación, la solidaridad. En más de cuarenta años han tejido un mapa moral del mundo que los sitúa entre los reconocimientos más respetados del planeta. No les falta excelencia, pero su repercusión se diluye demasiado pronto. Su valor es indiscutible; lo que escasea es la atención de una sociedad incapaz de valorar lo que realmente le conviene.", "Vivimos un tiempo en el que lo admirable se consume como una noticia más: se aplaude un instante y se olvida al siguiente. El brillo dura lo que tarda el ruido en reclamar su espacio. Es la consecuencia de una conversación pública empobrecida, donde el espectáculo sustituye al pensamiento y la polarización ocupa el lugar de la curiosidad. Lo importante ya no es entender, sino hablar más alto que los demás.", "La excelencia siempre ha sido escasa. Pero lo inquietante hoy no es su rareza, sino el desinterés con que la tratamos. Los medios, en lugar de proteger lo excepcional, lo miran con indiferencia. Se privilegia el ruido sobre el logro, la ocurrencia sobre la obra, el enfrentamiento sobre el mérito. El foco casi siempre apunta en la dirección equivocada: hacia lo que distrae, no hacia lo que enseña. Esa inversión de valores explica por qué lo admirable se desvanece tan pronto y la mediocridad se instala con tanta facilidad. Y nos impide hacer las preguntas adecuadas y, en consecuencia, obtener las respuestas necesarias.", "Por eso los Premios Princesa de Asturias son mucho más que una ceremonia: son un refugio seguro. Un recordatorio de que la cultura, la ciencia o el compromiso no son lujos ornamentales, sino cimientos de una sociedad decente. Cada premiado representa una forma de excelencia que no pretende brillar, sino inspirar: investigar para curar, crear para transmitir, escribir para iluminar. Y, sin embargo, ese ejemplo se apaga enseguida. Apenas deja huella en un país que, al día siguiente, vuelve a discutir de lo que lo divide y no de lo que lo engrandece.", "La fugacidad de lo admirable es uno de los grandes síntomas de nuestra época. No se trata solo de pérdida de memoria, sino de sensibilidad y entendimiento. Cuando una sociedad deja de admirar, empieza a deteriorarse: ya no se mide por lo que respeta, sino por lo que desprecia. Frente a esa erosión, los Premios Princesa de Asturias son una forma de resistencia cultural, una pausa civilizadora. Un instante de silencio que nos recuerda que la excelencia es una necesidad colectiva.", "Quizá esa sea su mayor lección: recordarnos, cada año, que lo admirable existe y que depende de nosotros que no sea fugaz; que sigue brillando a nuestra disposición por si algún día decidimos emularlo."];
+function renderFugacidad(){
+  otherArticleView.innerHTML = `<h1 class="piece-title">La fugacidad de lo admirable</h1><div class="piece-meta"><span>27 oct 2025</span></div><article class="body">${fugacidadParagraphs.map(p => `<p>${p}</p>`).join("")}</article>`;
+}
 renderOtherArticle();
 
 // ---------- router ----------
@@ -1341,7 +1347,12 @@ function route(){
     renderAll();
     show("all", "index");
     setMeta("Todos los Trasiegos — TRASIEGO", "Índice completo de Trasiegos publicados.");
+  } else if(path === "/otros-textos/la-fugacidad-de-lo-admirable"){
+    renderFugacidad();
+    show("otherArticle", "otros");
+    setMeta("La fugacidad de lo admirable — TRASIEGO", "Artículo sobre los Premios Princesa de Asturias de 2025 y la atención a la excelencia.");
   } else if(path === "/otros-textos/dos-bovedas"){
+    renderOtherArticle();
     show("otherArticle", "otros");
     setMeta("Dos bóvedas — TRASIEGO", "Artículo sobre los Premios Princesa de Asturias de 2026.");
   } else if(path === "/otros-textos"){
